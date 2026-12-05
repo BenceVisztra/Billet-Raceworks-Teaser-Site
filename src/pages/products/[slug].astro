@@ -1,0 +1,193 @@
+---
+import { getCollection } from "astro:content";
+import type { GetStaticPaths, InferGetStaticPropsType } from "astro";
+import { Image } from "astro:assets";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import HighlightStrip from "../../components/HighlightStrip.astro";
+import ProductSection from "../../components/ProductSection.astro";
+import ElectronicsSetup from "../../components/ElectronicsSetup.astro";
+import InquiryCTA from "../../components/InquiryCTA.astro";
+
+export const getStaticPaths = (async () => {
+  const products = await getCollection("products");
+
+  return products.map((product) => ({
+    params: { slug: product.id },
+    props: { product },
+  }));
+}) satisfies GetStaticPaths;
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+
+const { product } = Astro.props;
+const { data } = product;
+---
+
+<BaseLayout title={data.title} description={data.summary}>
+  <section class="border-b border-border">
+    <div
+      class="mx-auto max-w-6xl px-5 pb-12 pt-14 sm:px-8 lg:pb-16 lg:pt-20"
+    >
+      <div class="flex flex-wrap items-center gap-3">
+        <p
+          class="font-mono text-[11px] uppercase tracking-[0.22em] text-accent"
+        >
+          {data.eyebrow}
+        </p>
+        <span class="h-px w-6 bg-border" aria-hidden="true"></span>
+        <span
+          class="inline-flex items-center gap-2 border border-alert/40 bg-alert/10 px-2 py-1 font-mono text-[10px] uppercase tracking-[0.16em] text-text"
+        >
+          <span class="size-1.5 bg-alert" aria-hidden="true"></span>
+          {data.status}
+        </span>
+      </div>
+
+      <div class="mt-8 grid gap-8 lg:grid-cols-12 lg:items-end lg:gap-12">
+        <div class="lg:col-span-7">
+          <h1 class="text-5xl leading-[0.95] sm:text-6xl lg:text-7xl">
+            {data.title}
+          </h1>
+          <p class="mt-6 max-w-2xl text-lg leading-relaxed text-muted">
+            {data.tagline}
+          </p>
+        </div>
+
+        <div class="lg:col-span-5">
+          <p class="text-sm leading-relaxed text-text/80">{data.summary}</p>
+          <div class="mt-6 flex flex-wrap items-center gap-3">
+            <InquiryCTA
+              product={data.title}
+              label={`Inquire about ${data.title}`}
+            />
+            <a
+              href="#chassis"
+              class="inline-flex items-center justify-center gap-3 border border-border px-5 py-3 font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-text transition-colors hover:border-accent hover:text-accent"
+            >
+              Explore the chassis
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <figure class="mt-10 border border-border bg-surface p-2 sm:mt-12">
+        <Image
+          src={data.heroImage}
+          alt={data.heroAlt}
+          width={1800}
+          loading="eager"
+          fetchpriority="high"
+          quality={85}
+          class="h-auto w-full"
+        />
+        {
+          data.heroCaption && (
+            <figcaption class="px-1 pb-1 pt-2.5 font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
+              {data.heroCaption}
+            </figcaption>
+          )
+        }
+      </figure>
+    </div>
+  </section>
+
+  <HighlightStrip items={data.highlights} />
+
+  {
+    data.sections.map((section) => (
+      <ProductSection
+        id={section.id}
+        eyebrow={section.eyebrow}
+        title={section.title}
+        body={section.body}
+        features={section.features}
+        images={section.images}
+        imageLayout={section.imageLayout}
+      />
+    ))
+  }
+
+  {
+    data.electronics && (
+      <section id="electronics" class="scroll-mt-24 border-t border-border">
+        <div class="mx-auto max-w-6xl px-5 py-16 sm:px-8 lg:py-24">
+          <div class="grid gap-10 lg:grid-cols-12 lg:gap-14">
+            <div class="lg:col-span-5">
+              <p class="font-mono text-[11px] uppercase tracking-[0.22em] text-accent">
+                {data.electronics.eyebrow}
+              </p>
+              <h2 class="mt-4 text-3xl leading-tight sm:text-4xl">
+                {data.electronics.title}
+              </h2>
+              <p class="mt-5 max-w-prose text-base leading-relaxed text-muted">
+                {data.electronics.body}
+              </p>
+            </div>
+
+            <div class="grid gap-4 sm:grid-cols-2 lg:col-span-7">
+              {data.electronics.setups.map((setup, index) => (
+                <ElectronicsSetup
+                  index={index + 1}
+                  name={setup.name}
+                  subtitle={setup.subtitle}
+                  items={setup.items}
+                />
+              ))}
+            </div>
+          </div>
+
+          {data.electronics.note && (
+            <p class="mt-8 flex max-w-3xl gap-3 border-l-2 border-alert bg-alert/5 px-4 py-3 text-sm leading-relaxed text-muted">
+              <span class="pt-0.5 font-mono text-[10px] uppercase tracking-[0.18em] text-text">
+                Note
+              </span>
+              <span>{data.electronics.note}</span>
+            </p>
+          )}
+        </div>
+      </section>
+    )
+  }
+
+  {
+    data.developer && (
+      <section class="border-t border-border">
+        <div class="mx-auto grid max-w-6xl gap-5 px-5 py-12 sm:px-8 md:grid-cols-12 md:gap-10">
+          <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-muted md:col-span-3">
+            Developed by
+          </p>
+          <div class="md:col-span-9">
+            <p class="font-display text-2xl font-bold italic leading-none">
+              {data.developer.name}
+            </p>
+            <p class="mt-3 max-w-3xl text-sm leading-relaxed text-muted">
+              {data.developer.bio}
+            </p>
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  <section id="inquiry" class="scroll-mt-24 border-t border-border">
+    <div
+      class="mx-auto flex max-w-6xl flex-col gap-6 px-5 py-16 sm:px-8 md:flex-row md:items-end md:justify-between"
+    >
+      <div>
+        <p
+          class="font-mono text-[11px] uppercase tracking-[0.22em] text-accent"
+        >
+          Inquiries
+        </p>
+        <h2 class="mt-3 text-3xl sm:text-4xl">
+          {data.title} is in development.
+        </h2>
+        <p class="mt-3 max-w-xl text-sm leading-relaxed text-muted">
+          Request build details and availability as the platform approaches
+          release.
+        </p>
+      </div>
+      <InquiryCTA product={data.title} label="Start an inquiry" />
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,36 @@
+---
+import { site } from "../config/site";
+
+interface Props {
+  product?: string;
+  label?: string;
+  variant?: "primary" | "ghost" | "link";
+  class?: string;
+}
+
+const {
+  product,
+  label = "Inquire",
+  variant = "primary",
+  class: className,
+} = Astro.props;
+
+const subject = product
+  ? `Inquiry — ${product}`
+  : `Inquiry — ${site.name}`;
+const href = `mailto:${site.contactEmail}?subject=${encodeURIComponent(subject)}`;
+
+const variants = {
+  primary:
+    "inline-flex items-center justify-center gap-3 border border-accent bg-accent px-5 py-3 font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-bg transition-colors hover:border-accent-bright hover:bg-accent-bright",
+  ghost:
+    "inline-flex items-center justify-center gap-3 border border-border px-5 py-3 font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-text transition-colors hover:border-accent hover:text-accent",
+  link:
+    "inline-flex items-center font-mono text-[11px] uppercase tracking-[0.18em] text-muted transition-colors hover:text-accent",
+};
+---
+
+<a href={href} class:list={[variants[variant], className]}>
+  <span>{label}</span>
+  {variant !== "link" && <span aria-hidden="true">→</span>}
+</a>

@@ -1,0 +1,30 @@
+---
+interface Props {
+  index: number;
+  name: string;
+  subtitle?: string;
+  items: string[];
+}
+
+const { index, name, subtitle, items } = Astro.props;
+---
+
+<article class="flex flex-col border border-border bg-surface">
+  <header class="border-b border-border px-5 py-5">
+    <p class="font-mono text-[10px] uppercase tracking-[0.22em] text-accent">
+      {String(index).padStart(2, "0")}
+    </p>
+    <h3 class="mt-2 text-2xl leading-none">{name}</h3>
+    {subtitle && <p class="mt-2 text-sm text-muted">{subtitle}</p>}
+  </header>
+  <ul class="flex-1 divide-y divide-border px-5">
+    {
+      items.map((item) => (
+        <li class="flex gap-3 py-3.5 text-sm leading-relaxed text-text">
+          <span class="mt-2 size-1 shrink-0 bg-accent" aria-hidden="true" />
+          <span>{item}</span>
+        </li>
+      ))
+    }
+  </ul>
+</article>

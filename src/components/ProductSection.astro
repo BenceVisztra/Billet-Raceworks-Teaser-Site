@@ -1,0 +1,94 @@
+---
+import { Image } from "astro:assets";
+import type { ImageMetadata } from "astro";
+
+interface SectionImage {
+  src: ImageMetadata;
+  alt: string;
+  caption?: string;
+}
+
+interface Props {
+  id: string;
+  eyebrow: string;
+  title: string;
+  body: string;
+  features?: string[];
+  images?: SectionImage[];
+  imageLayout?: "stack" | "grid";
+}
+
+const {
+  id,
+  eyebrow,
+  title,
+  body,
+  features = [],
+  images = [],
+  imageLayout = "stack",
+} = Astro.props;
+---
+
+<section id={id} class="scroll-mt-24 border-t border-border">
+  <div class="mx-auto max-w-6xl px-5 py-16 sm:px-8 lg:py-24">
+    <div class="grid gap-10 lg:grid-cols-12 lg:gap-14">
+      <div class="lg:col-span-6">
+        <p class="font-mono text-[11px] uppercase tracking-[0.22em] text-accent">
+          {eyebrow}
+        </p>
+        <h2 class="mt-4 text-3xl leading-tight sm:text-4xl">{title}</h2>
+        <p class="mt-5 max-w-prose text-base leading-relaxed text-muted">
+          {body}
+        </p>
+      </div>
+
+      {
+        features.length > 0 && (
+          <div class="lg:col-span-6">
+            <ul class="divide-y divide-border border-y border-border">
+              {features.map((feature, index) => (
+                <li class="flex gap-4 py-3.5">
+                  <span class="pt-0.5 font-mono text-[10px] tracking-[0.12em] text-accent">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <span class="text-sm leading-relaxed text-text">
+                    {feature}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )
+      }
+    </div>
+
+    {
+      images.length > 0 && (
+        <div
+          class:list={[
+            "mt-10 grid items-start gap-4",
+            imageLayout === "grid" && "sm:grid-cols-2",
+          ]}
+        >
+          {images.map((image) => (
+            <figure class="border border-border bg-surface p-1.5">
+              <Image
+                src={image.src}
+                alt={image.alt}
+                width={imageLayout === "grid" ? 900 : 1400}
+                loading="lazy"
+                quality={82}
+                class="h-auto w-full"
+              />
+              {image.caption && (
+                <figcaption class="px-1 pb-1 pt-2.5 font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
+                  {image.caption}
+                </figcaption>
+              )}
+            </figure>
+          ))}
+        </div>
+      )
+    }
+  </div>
+</section>
