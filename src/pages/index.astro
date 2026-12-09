@@ -28,15 +28,15 @@ if (!product) {
           <span class="block">to race.</span>
         </h1>
         <p class="mt-6 max-w-xl text-lg leading-relaxed text-muted">
-          CNC-milled electric raceboards built around karting tires, billet
-          aluminium chassis, and motorsport-grade suspension geometry.
+          CNC-milled electric raceboards built around structural chassis,
+          race-derived wheels, and motorsport-grade geometry.
         </p>
       </div>
 
       <div class="lg:col-span-5">
         <div class="border-l-2 border-accent pl-5">
           <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-muted">
-            Current platform
+            Featured platform
           </p>
           <p class="mt-2 font-display text-2xl font-bold italic leading-none">
             {product.data.title}
@@ -91,16 +91,24 @@ if (!product) {
       <div class="lg:col-span-9">
         <h2 class="text-3xl leading-tight sm:text-4xl">Hardware first.</h2>
         <p class="mt-4 max-w-2xl text-base leading-relaxed text-muted">
-          Karting tires, a structural billet chassis, and load-reactive truck
-          geometry are designed as one system. Electronics are enclosed inside
-          the deck, not bolted to the top.
+          Structural chassis, race-derived wheels, and load-reactive geometry
+          are designed as one system. The deck is structure, not a mounting
+          plate.
         </p>
-        <a
-          href={`/products/${product.id}/`}
-          class="mt-7 inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-text transition-colors hover:text-accent"
-        >
-          {product.data.title} details <span aria-hidden="true">→</span>
-        </a>
+        <div class="mt-7 flex flex-wrap items-center gap-5">
+          <a
+            href={`/products/${product.id}/`}
+            class="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-text transition-colors hover:text-accent"
+          >
+            {product.data.title} details <span aria-hidden="true">→</span>
+          </a>
+          <a
+            href="/products/"
+            class="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-muted transition-colors hover:text-accent"
+          >
+            All platforms <span aria-hidden="true">→</span>
+          </a>
+        </div>
       </div>
     </div>
   </section>

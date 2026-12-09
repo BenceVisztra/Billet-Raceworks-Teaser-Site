@@ -6,6 +6,9 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import HighlightStrip from "../../components/HighlightStrip.astro";
 import ProductSection from "../../components/ProductSection.astro";
 import ElectronicsSetup from "../../components/ElectronicsSetup.astro";
+import OptionCards from "../../components/OptionCards.astro";
+import DevelopmentNotice from "../../components/DevelopmentNotice.astro";
+import ProductGallery from "../../components/ProductGallery.astro";
 import InquiryCTA from "../../components/InquiryCTA.astro";
 
 export const getStaticPaths = (async () => {
@@ -21,6 +24,13 @@ type Props = InferGetStaticPropsType<typeof getStaticPaths>;
 
 const { product } = Astro.props;
 const { data } = product;
+
+const exploreTarget = data.comparison
+  ? `#${data.comparison.id}`
+  : `#${data.sections[0]?.id ?? "main"}`;
+const exploreLabel = data.comparison
+  ? "Explore the wheel setups"
+  : "Explore the platform";
 ---
 
 <BaseLayout title={data.title} description={data.summary}>
@@ -61,10 +71,10 @@ const { data } = product;
               label={`Inquire about ${data.title}`}
             />
             <a
-              href="#chassis"
+              href={exploreTarget}
               class="inline-flex items-center justify-center gap-3 border border-border px-5 py-3 font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-text transition-colors hover:border-accent hover:text-accent"
             >
-              Explore the chassis
+              {exploreLabel}
             </a>
           </div>
         </div>
@@ -92,6 +102,30 @@ const { data } = product;
   </section>
 
   <HighlightStrip items={data.highlights} />
+
+  {
+    data.notice && (
+      <DevelopmentNotice
+        eyebrow={data.notice.eyebrow}
+        title={data.notice.title}
+        body={data.notice.body}
+        items={data.notice.items}
+      />
+    )
+  }
+
+  {
+    data.comparison && (
+      <OptionCards
+        id={data.comparison.id}
+        eyebrow={data.comparison.eyebrow}
+        title={data.comparison.title}
+        body={data.comparison.body}
+        note={data.comparison.note}
+        items={data.comparison.items}
+      />
+    )
+  }
 
   {
     data.sections.map((section) => (
@@ -146,6 +180,17 @@ const { data } = product;
           )}
         </div>
       </section>
+    )
+  }
+
+  {
+    data.gallery && (
+      <ProductGallery
+        eyebrow={data.gallery.eyebrow}
+        title={data.gallery.title}
+        body={data.gallery.body}
+        images={data.gallery.items}
+      />
     )
   }
 

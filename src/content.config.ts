@@ -23,6 +23,36 @@ const products = defineCollection({
           }),
         )
         .min(1),
+      notice: z
+        .object({
+          eyebrow: z.string().default("Development status"),
+          title: z.string(),
+          body: z.string(),
+          items: z.array(z.string()).default([]),
+        })
+        .optional(),
+      comparison: z
+        .object({
+          id: z.string().default("options"),
+          eyebrow: z.string(),
+          title: z.string(),
+          body: z.string(),
+          note: z.string().optional(),
+          items: z
+            .array(
+              z.object({
+                tag: z.string().optional(),
+                name: z.string(),
+                subtitle: z.string().optional(),
+                image: image(),
+                alt: z.string(),
+                body: z.string(),
+                features: z.array(z.string()).default([]),
+              }),
+            )
+            .min(1),
+        })
+        .optional(),
       sections: z
         .array(
           z.object({
@@ -38,6 +68,7 @@ const products = defineCollection({
                   src: image(),
                   alt: z.string(),
                   caption: z.string().optional(),
+                  wide: z.boolean().default(false),
                 }),
               )
               .default([]),
@@ -56,6 +87,22 @@ const products = defineCollection({
                 name: z.string(),
                 subtitle: z.string().optional(),
                 items: z.array(z.string()),
+              }),
+            )
+            .min(1),
+        })
+        .optional(),
+      gallery: z
+        .object({
+          eyebrow: z.string().default("Gallery"),
+          title: z.string(),
+          body: z.string().optional(),
+          items: z
+            .array(
+              z.object({
+                src: image(),
+                alt: z.string(),
+                caption: z.string().optional(),
               }),
             )
             .min(1),

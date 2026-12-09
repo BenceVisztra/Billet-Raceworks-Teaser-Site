@@ -6,6 +6,7 @@ interface SectionImage {
   src: ImageMetadata;
   alt: string;
   caption?: string;
+  wide?: boolean;
 }
 
 interface Props {
@@ -71,11 +72,16 @@ const {
           ]}
         >
           {images.map((image) => (
-            <figure class="border border-border bg-surface p-1.5">
+            <figure
+              class:list={[
+                "border border-border bg-surface p-1.5",
+                image.wide && "sm:col-span-2",
+              ]}
+            >
               <Image
                 src={image.src}
                 alt={image.alt}
-                width={imageLayout === "grid" ? 900 : 1400}
+                width={imageLayout === "grid" && !image.wide ? 900 : 1400}
                 loading="lazy"
                 quality={82}
                 class="h-auto w-full"

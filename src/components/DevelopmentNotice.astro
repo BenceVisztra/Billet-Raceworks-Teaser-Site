@@ -1,0 +1,43 @@
+---
+interface Props {
+  eyebrow: string;
+  title: string;
+  body: string;
+  items?: string[];
+}
+
+const { eyebrow, title, body, items = [] } = Astro.props;
+---
+
+<section class="border-t border-border bg-surface">
+  <div class="mx-auto max-w-6xl px-5 py-8 sm:px-8">
+    <div
+      class="grid gap-6 border-l-2 border-alert bg-alert/5 px-5 py-5 sm:grid-cols-12 sm:gap-8"
+    >
+      <div class="sm:col-span-4">
+        <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-muted">
+          {eyebrow}
+        </p>
+        <h2 class="mt-2 text-2xl leading-tight">{title}</h2>
+      </div>
+      <div class="sm:col-span-8">
+        <p class="text-sm leading-relaxed text-text/80">{body}</p>
+        {
+          items.length > 0 && (
+            <ul class="mt-4 grid gap-x-6 gap-y-2 sm:grid-cols-2">
+              {items.map((item) => (
+                <li class="flex gap-2 text-sm leading-relaxed text-muted">
+                  <span
+                    class="mt-1.5 size-1 shrink-0 bg-alert"
+                    aria-hidden="true"
+                  />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          )
+        }
+      </div>
+    </div>
+  </div>
+</section>
