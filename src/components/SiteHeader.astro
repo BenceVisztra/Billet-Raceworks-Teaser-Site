@@ -1,4 +1,5 @@
 ---
+import { withBase } from "../config/site";
 import Logo from "./Logo.astro";
 import InquiryCTA from "./InquiryCTA.astro";
 ---
@@ -10,7 +11,7 @@ import InquiryCTA from "./InquiryCTA.astro";
     <Logo />
     <nav aria-label="Primary" class="flex items-center gap-4 sm:gap-7">
       <a
-        href="/products/"
+        href={withBase("/products/")}
         class="font-mono text-[11px] uppercase tracking-[0.18em] text-muted transition-colors hover:text-text"
       >
         Products

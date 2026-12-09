@@ -24,3 +24,13 @@ Product entries live in `src/content/products/*.md` and are rendered by
 with frontmatter matching the schema in `src/content.config.ts`. Product images
 belong in `src/assets/products/<slug>/` and are referenced relative to the
 Markdown file so Astro can optimize them.
+
+## Deployment
+
+Pushes to `main` build and deploy the site with GitHub Pages via
+`.github/workflows/deploy.yml`.
+
+Enable Pages once in the repository under **Settings → Pages → Build and
+deployment → Source: GitHub Actions**. The site is published at:
+
+`https://bencevisztra.github.io/Billet-Raceworks-Teaser-Site/`

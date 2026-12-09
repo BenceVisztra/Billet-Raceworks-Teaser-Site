@@ -2,7 +2,7 @@
 import "../styles/global.css";
 import SiteHeader from "../components/SiteHeader.astro";
 import SiteFooter from "../components/SiteFooter.astro";
-import { site } from "../config/site";
+import { site, withBase } from "../config/site";
 
 interface Props {
   title?: string;
@@ -27,7 +27,7 @@ const pageTitle = title
     <meta property="og:description" content={description} />
     <meta property="og:site_name" content={site.name} />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href={withBase("/favicon.svg")} type="image/svg+xml" />
     <title>{pageTitle}</title>
   </head>
   <body class="flex min-h-svh flex-col bg-bg text-text">

@@ -5,3 +5,11 @@ export const site = {
   // TODO: Confirm the production inbox before launch.
   contactEmail: "hello@billetraceworks.com",
 } as const;
+
+export function withBase(path: string): string {
+  if (!path.startsWith("/") || path.startsWith("//")) {
+    return path;
+  }
+
+  return `${import.meta.env.BASE_URL.replace(/\/$/, "")}${path}`;
+}
