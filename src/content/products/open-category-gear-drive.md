@@ -3,7 +3,7 @@ title: Open Category Gear Drive
 kind: component
 eyebrow: Drivetrain
 status: Testing phase
-tagline: A compact two-stage reduction for Open category builds, reserved for the Expert race package.
+tagline: A two-stage reduction system for Open category builds, reserved for the Expert race package.
 summary: The Open Category Gear Drive uses a hybrid 1.25 / 1.75 module gear train, a fixed 16.5:1 ratio, and a 120 mm case. It is designed for 40,000 rpm and 7 Nm input, with 115 Nm output per drive.
 heroImage: ../../assets/products/open-gd/externals.png
 heroAlt: Exterior view of the Open Category Gear Drive with a black TP Power motor, billet aluminium case, carbon fiber crashbar, and Tito kart hub output.
