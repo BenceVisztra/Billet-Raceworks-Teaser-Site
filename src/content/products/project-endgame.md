@@ -19,7 +19,7 @@ highlights:
     note: Package dependent
   - value: 4WD
     label: Drivetrain
-    note: 4 inrunners / 4 Reachers
+    note: TP Power 5870 490 Kv / Reacher 6385 151 kV
   - value: 250–280 mm
     label: Wheel size
     note: 10–11 in / kart / PMT
