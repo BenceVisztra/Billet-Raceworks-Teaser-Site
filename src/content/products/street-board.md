@@ -14,7 +14,7 @@ highlights:
   - value: 2.59–4.25
     label: Two-stage gear ratio
     note: Compact gear drives
-  - value: 152 kV
+  - value: 0.5 G adaptive acceleration
     label: Reacher 6475 motors
     note: Street drivetrain
   - value: 81 / 125
