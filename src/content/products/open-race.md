@@ -109,7 +109,7 @@ sections:
         caption: Complete gear drive — motor, case, handle/crashbar, and kart hub output.
       - src: ../../assets/products/open-gd/internals.png
         alt: Cutaway view of the two-stage gear drive showing the high-speed and high-torque gear stages inside the billet case.
-        caption: Two-stage gear train — 1.25 module high-speed stage and 1.75 module high-torque stage.
+        caption: Two-stage gear train — 1.25 / 1.75 module stages.
   - id: swingarm
     eyebrow: Suspension geometry
     title: Low angle, more turn under load.

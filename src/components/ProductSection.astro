@@ -67,7 +67,7 @@ const {
       images.length > 0 && (
         <div
           class:list={[
-            "mt-10 grid items-start gap-4",
+            "mt-10 grid gap-4",
             imageLayout === "grid" && "sm:grid-cols-2",
           ]}
         >
@@ -75,19 +75,35 @@ const {
             <figure
               class:list={[
                 "border border-border bg-surface p-1.5",
+                imageLayout === "grid" && "sm:flex sm:h-full sm:flex-col",
                 image.wide && "sm:col-span-2",
               ]}
             >
-              <Image
-                src={image.src}
-                alt={image.alt}
-                width={imageLayout === "grid" && !image.wide ? 900 : 1400}
-                loading="lazy"
-                quality={82}
-                class="h-auto w-full"
-              />
+              <div
+                class:list={[
+                  "overflow-hidden",
+                  imageLayout === "grid" && "sm:min-h-0 sm:flex-1",
+                ]}
+              >
+                <Image
+                  src={image.src}
+                  alt={image.alt}
+                  width={imageLayout === "grid" && !image.wide ? 900 : 1400}
+                  loading="lazy"
+                  quality={82}
+                  class:list={[
+                    "h-auto w-full",
+                    imageLayout === "grid" && "sm:h-full sm:object-cover",
+                  ]}
+                />
+              </div>
               {image.caption && (
-                <figcaption class="px-1 pb-1 pt-2.5 font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
+                <figcaption
+                  class:list={[
+                    "shrink-0 px-1 pb-1 pt-2.5 font-mono text-[10px] uppercase tracking-[0.16em] text-muted",
+                    imageLayout === "grid" && "sm:min-h-11",
+                  ]}
+                >
                   {image.caption}
                 </figcaption>
               )}
