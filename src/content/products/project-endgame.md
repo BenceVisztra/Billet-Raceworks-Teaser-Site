@@ -77,14 +77,15 @@ sections:
       simpler drive system. The hybrid-module gear train uses a 1.25 module
       high-speed stage and a 1.75 module high-torque stage to balance tooth
       stress. The gear teeth are case hardened to 55–60 HRC for wear
-      resistance, with a fixed 16.5:1 final ratio. The rear axle is designed to
-      put down ~1 G of acceleration on 254 mm (10 in) tires. The board
-      typically runs a 20:80 or 25:75 power split: the front wheels contribute
-      less traction under acceleration, and the rear wheels contribute less
-      under braking. The 120 mm effective case diameter keeps clearance for
-      off-road use, while the integrated 20 mm carbon fiber tube serves as a
-      handle and crashbar. The current design targets long-term operation with
-      minimal servicing.
+      resistance, with a fixed 16.5:1 final ratio. The drivetrain is designed
+      for ~1 G acceleration on 254 mm (10 in) tires in RWD only. The recommended
+      configuration is 4WD with a 20:80 or 25:75 front/rear power split for
+      acceleration, and the inverse split for braking. The 120 mm effective
+      case diameter keeps clearance for off-road use, while the integrated
+      20 mm carbon fiber tube serves as a handle and crashbar. The current
+      design targets long-term operation with minimal servicing, with a pledge
+      to open source the design of replacement parts if we ever stop selling
+      them.
     features:
       - Designed for 40,000 rpm and 7 Nm input; 115 Nm output per drive
       - 'Theoretical top speed: ~100–110 km/h on 254 mm (10 in) tires'

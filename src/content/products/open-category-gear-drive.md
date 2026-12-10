@@ -58,12 +58,15 @@ sections:
     eyebrow: Targets
     title: Designed for race loads.
     body: >-
-      The rear axle is designed for ~1 G acceleration on 254 mm tires, with a
-      20:80 or 25:75 front/rear power split. The current design targets
-      long-term operation with minimal servicing.
+      The drivetrain is designed for ~1 G acceleration on 254 mm tires in RWD
+      only. The recommended configuration is 4WD with a 20:80 or 25:75
+      front/rear power split for acceleration, and the inverse split for
+      braking. The current design targets long-term operation with minimal
+      servicing, with a pledge to open source the design of replacement parts
+      if we ever stop selling them.
     features:
-      - 'Rear axle acceleration target: ~1 G'
-      - 'Typical power split: 20:80 / 25:75 front/rear'
+      - 'RWD acceleration target: ~1 G on 254 mm tires'
+      - 'Recommended 4WD split: 20:80 / 25:75 front/rear'
       - 'Theoretical top speed: ~100–110 km/h on 254 mm tires'
       - 'Primary motor: TP Power 5870 (58 × 122 mm), 490 Kv'
       - 'Theoretical service life: ~60,000 km'
