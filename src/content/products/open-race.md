@@ -25,11 +25,16 @@ sections:
     eyebrow: Chassis
     title: Billet structure, sealed electronics.
     body: >-
-      The deck is machined from billet aluminium and doubles as the electronics
-      enclosure. Battery, controllers, and wiring sit inside the chassis,
+      The chassis is CNC-milled from billet aluminium and paired with a
+      structural sheet metal enclosure. A torsion-box structure gives the
+      chassis zero torsional flex, so rider input translates directly into
+      turning. The result is direct, predictable, and consistent steering
+      response. Battery, controllers, and wiring sit inside the chassis,
       keeping the top surface clear and mass low.
     features:
-      - CNC-milled billet aluminium chassis and enclosure
+      - CNC-milled billet aluminium chassis and structural sheet metal enclosure
+      - Torsion-box chassis with zero torsional flex
+      - Direct, predictable, consistent steering response
       - Tito Duality trucks with Riptide bushings
       - Karting racing tires — 10×4.5–5
       - No top-mounted electronics
