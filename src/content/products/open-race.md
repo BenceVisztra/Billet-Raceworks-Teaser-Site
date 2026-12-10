@@ -64,6 +64,14 @@ sections:
       - 'Measured lateral grip: up to ~2 G, optimal conditions (Mojo D5)'
       - 'PMT pocketbike slick: 110/55R6.5 R — cold, indoor concrete, worn nonabrasive asphalt'
       - 'Tire choice follows surface and ambient temperature'
+    imageLayout: grid
+    images:
+      - src: ../../assets/products/open-race/tires-kart.png
+        alt: Open Race rear axle fitted with 10×4.5–5 kart tires outdoors.
+        caption: Kart tires — 10×4.5–5.
+      - src: ../../assets/products/open-race/tires-pmt.png
+        alt: Open Race rear axle fitted with PMT 110/55R6.5 R pocketbike slick tires indoors.
+        caption: PMT pocketbike slicks — 110/55R6.5 R.
   - id: gear-drive
     eyebrow: Drivetrain
     title: Two-stage gear drive.
