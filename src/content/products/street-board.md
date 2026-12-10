@@ -88,7 +88,10 @@ sections:
     title: Reacher 6475. Two compact stages.
     body: >-
       The drivetrain uses a super-compact two-stage reduction to keep the rear
-      package tight while reaching the target street speed.
+      package tight while reaching the target street speed. The outside-facing
+      motor orientation allows much narrower trucks than typically seen on a
+      performance-oriented esk8 — ~265 mm wheel to wheel — for more predictable
+      handling near the edge of grip on urethane wheels.
     features:
       - Reacher 6475 motors, 152 kV
       - 2.59–4.25:1 ratio range
