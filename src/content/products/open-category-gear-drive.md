@@ -22,7 +22,7 @@ highlights:
     label: Case diameter
     note: Off-road clearance
   - value: ~60,000 km
-    label: Service life
+    label: Theoretical life expectancy
     note: Gear wear and bearings
 sections:
   - id: gear-train
