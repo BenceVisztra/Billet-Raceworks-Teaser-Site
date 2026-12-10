@@ -3,17 +3,17 @@ title: Open Race
 eyebrow: Race chassis
 status: In development
 tagline: A karting-derived electric raceboard built around real racing tires, a CNC-milled aluminium chassis, and motorsport-grade suspension geometry.
-summary: Open Race is a competition platform built as one system — karting tires, a structural billet chassis, and load-reactive truck geometry. Electronics are enclosed inside the deck, with 20S power on tap.
+summary: Open Race is a competition platform built as one system — karting tires, a structural billet chassis, and load-reactive truck geometry. Electronics are enclosed inside the deck, with a 20S6P tabless battery on tap.
 heroImage: ../../assets/products/open-race/open-race-complete.png
 heroAlt: Top view of the complete Open Race board with a billet aluminium chassis, karting race tires, and gold anodized hubs.
 heroCaption: Open Race — complete assembly.
 highlights:
-  - value: 30–50 kW
+  - value: 20–48 kW
     label: Peak power
-    note: Battery-current limited
-  - value: 20S
+    note: Package dependent
+  - value: 20S6P
     label: Battery architecture
-    note: 5P / 6P tabless
+    note: Tabless cells / copper interconnects
   - value: 4WD
     label: Drive
     note: Four inrunner motors
@@ -52,16 +52,20 @@ sections:
       hybrid-module gear train uses a 1.25 module high-speed stage and a 1.75
       module high-torque stage to balance tooth stress. The gear teeth are case
       hardened to 55–60 HRC for wear resistance, with a fixed 16.5:1 final
-      ratio. The 120 mm effective case diameter keeps clearance for
-      off-road use, while the integrated 20 mm carbon fiber tube serves as a
-      handle and crashbar. The current design targets long-term operation with
-      minimal servicing.
+      ratio. The rear axle is designed to put down ~1 G (9.81 m/s²) of
+      acceleration on 254 mm (10 in) tires. The board typically runs an 80:20
+      or 75:25 power split: the front wheels contribute less traction under
+      acceleration, and the rear wheels contribute less under braking. The
+      120 mm effective case diameter keeps clearance for off-road use, while
+      the integrated 20 mm carbon fiber tube serves as a handle and crashbar.
+      The current design targets long-term operation with minimal servicing.
     features:
       - 'Fixed final ratio: 16.5:1'
       - 'Hybrid module: 1.25 high-speed stage / 1.75 high-torque stage'
       - 'Case-hardened gear teeth: 55–60 HRC'
       - Designed for 40,000 rpm and 7 Nm input; 115 Nm output per drive
-      - Designed around ~1 G (9.81 m/s²), 2WD, and 254 mm (10 in) tires
+      - 'Rear axle acceleration target: ~1 G (9.81 m/s²)'
+      - 'Typical power split: 80:20 / 75:25 front/rear'
       - 'Theoretical top speed: ~100–110 km/h on 254 mm (10 in) tires'
       - 120 mm effective case diameter for off-road ground clearance
       - 240 mm Tito Duality trucks; Tito Systems kart hubs as output
@@ -100,43 +104,47 @@ sections:
     eyebrow: Packaging
     title: Built around the pack.
     body: >-
-      The chassis accepts a 20S5P or 20S6P tabless-cell pack, or ten 4S 9.5 Ah
-      LiPo packs wired for 20S. Controllers and wiring are distributed front and
-      rear inside the enclosure.
+      The chassis is built around a 20S6P tabless-cell pack with welded copper
+      interconnects. Controllers and wiring are distributed front and rear
+      inside the enclosure.
     features:
-      - 20S5P / 20S6P tabless-cell battery
-      - 10× 4S 9.5 Ah LiPo packs for a 20S configuration
+      - 20S6P tabless-cell battery
+      - Welded copper interconnects
       - Electronics distributed inside the chassis
       - No external top-mounted enclosure
     imageLayout: stack
     images:
       - src: ../../assets/products/open-race/open-race-internals.png
         alt: Open Race chassis internals showing battery cells and electronics packaged inside the deck.
-        caption: 20S pack and electronics inside the chassis.
+        caption: 20S6P pack and electronics inside the chassis.
 electronics:
   eyebrow: Electronics
-  title: Two build levels.
+  title: Two race packages.
   body: >-
-    Both configurations share a 20S architecture. Choose the output level that
-    matches your racing class and risk tolerance.
+    Both packages share a 20S6P tabless-cell battery with welded copper
+    interconnects. Custom ESCs with package-specific power outputs are expected
+    in 2027 H2.
   note: >-
     Peak power is calculated from battery current, not phase current. The
-    30–50 kW configuration is intended for experienced riders.
+    expert package is intended for top riders only. Traction control, ABS,
+    torque vectoring, and advanced telemetry are reserved for the complete
+    electronics package.
   setups:
-    - name: Maximum output
-      subtitle: Experienced riders
+    - name: Expert race package
+      subtitle: Top riders only
       items:
-        - 30–50 kW peak, depending on battery configuration
-        - 20S5P / 20S6P tabless cells, or 10× 4S 9.5 Ah LiPo
-        - MakerX G300 / 2G300 VESCs
-        - 4× SSS 56154 inrunners — 280 / 330 KV
-        - Custom two-stage gear drives, released after the chassis
-    - name: Pro race
-      subtitle: Competitive on most tracks
+        - 'Battery current target: 400–600 A (~32–48 kW)'
+        - 'Electronics headroom target: rider is the limit, not the board'
+        - Full throttle intentionally difficult to reach, even for experts
+        - Motor temperature headroom retained under race use
+        - 'Custom ESC, expected 2027 H2'
+    - name: Pro race package
+      subtitle: Short and medium tracks
       items:
-        - 20S5P / 20S6P tabless-cell pack
-        - 4× Reacher motors — 6385 front, 6395 rear
-        - D100s / SKP Solo VESCs
+        - 'Motor controllers limited to ~250 A battery current (~20 kW)'
+        - '~0.7 G (6.87 m/s²) 4WD acceleration'
+        - '~80 km/h top speed'
+        - 'Custom ESC, expected 2027 H2'
 developer:
   name: Bence Visztra
   bio: >-
