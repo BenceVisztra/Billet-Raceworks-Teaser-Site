@@ -159,9 +159,11 @@ electronics:
   eyebrow: Electronics
   title: Two race packages.
   body: >-
-    Both packages share a 20S6P tabless-cell battery with welded copper
-    interconnects. Custom ESCs with package-specific power outputs are expected
-    in 2027 H2.
+    Both packages share the exact same 20S6P tabless-cell battery with welded
+    copper interconnects. Custom ESCs with package-specific power outputs are
+    expected in 2027 H2. Batteries and electronics will normally only be
+    offered once the ESCs are ready. However, please contact us if you want
+    something sooner.
   note: >-
     Peak power is calculated from battery current, not phase current. The
     expert package is intended for top riders only. Traction control, ABS,
