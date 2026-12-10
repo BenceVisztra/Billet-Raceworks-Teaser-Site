@@ -128,7 +128,7 @@ sections:
       - Emulates mountainboard tip-angle flex without torsional flex
       - 'Low truck angle for most riding; increases under steering load'
       - Stable low-angle setup without sacrificing turn-in
-      - Compression and decompression fine-tune the corner line
+      - Compression and decompression intuitively fine-tune the corner line
       - Red Riptide bushing interface
     imageLayout: grid
     images:
