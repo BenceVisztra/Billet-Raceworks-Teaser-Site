@@ -121,8 +121,8 @@ sections:
       high-G corners. This allows a stable low-angle setup without giving up
       turning. More weight in a corner means more turning, and compression or
       decompression into and out of a corner fine-tunes the line. The effect is
-      opposite to slip-angle generation and benefits precision with low-slip
-      tires such as kart tires.
+      opposite to slip-angle generation and benefits predictability and
+      precision with low-slip tires such as kart tires.
     features:
       - Billet swingarm with a serviceable pivot
       - Emulates mountainboard tip-angle flex without torsional flex
