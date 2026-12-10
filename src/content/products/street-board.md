@@ -6,7 +6,7 @@ tagline: A 2-in-1 street raceboard with an 81 mm FTW race setup and a 125 mm Keg
 summary: One chassis, two wheel systems. Run the FTW 81 for the planned spec race series, or the SR125 for daily comfort and grip. A compact two-stage drivetrain and custom ESC development sit underneath.
 heroImage: ../../assets/products/street-ftw81/ftw-back-side.png
 heroAlt: Rear three-quarter view of the Street Board in its FTW 81 configuration, with a billet aluminium chassis and blue urethane wheels.
-heroCaption: Early development render — FTW 81 setup. Not final production geometry.
+heroCaption: Development render — FTW 81 setup.
 highlights:
   - value: "~60 km/h"
     label: Target top speed
@@ -22,11 +22,11 @@ highlights:
     note: FTW / SR125
 notice:
   eyebrow: Development status
-  title: Early development state.
+  title: Development state.
   body: >-
-    The pictures on this page show an early development state for this teaser.
-    Trucks, LDP-style brackets, and the chassis still need to be redesigned to
-    final, production-ready parts.
+    The pictures on this page show the current state of the teaser. Trucks,
+    LDP-style brackets, and the chassis still need to be redesigned to final,
+    production-ready parts.
   items:
     - Final construction is likely a carbon fibre unibody.
     - The mounting brackets will either be adapted to ride-height-adjusting brackets for extra daily-use ground clearance, or swapped for a slim swingarm suspension. Send us a message about which would work best for you.
@@ -113,8 +113,7 @@ sections:
     eyebrow: Ride targets
     title: Medium-high power, low mass.
     body: >-
-      The target is usable street power in a compact package. Final output and
-      tuning will be confirmed after testing.
+      The target is usable street power in a compact package.
     features:
       - ~0.5 G target acceleration — testing pending
       - Medium-high street power target
@@ -124,8 +123,7 @@ electronics:
   eyebrow: Power & control
   title: Custom ESCs in development.
   body: >-
-    Battery architecture and ESC tuning are still being finalized ahead of
-    testing.
+    Battery architecture and ESC tuning are still being finalized.
   note: >-
     ~0.5 G is a target, not a confirmed output. Battery, ESC, and drivetrain
     specifications are subject to change.
@@ -136,20 +134,17 @@ electronics:
         - 18S2P / 20S2P architecture
         - Final configuration to be decided
         - Medium-high street power target
-        - Testing required before release
     - name: Control
       subtitle: Custom ESC development
       items:
         - Fully custom ESCs in development
         - Adaptive, equal acceleration for every racer
         - Spec-race oriented control
-        - Final tuning pending testing
 gallery:
   eyebrow: Development views
   title: More SR125 views.
   body: >-
-    Additional views of the daily setup. These renders are an early development
-    state, not final production geometry.
+    Additional views of the daily setup.
   items:
     - src: ../../assets/products/street-sr125/sr125-bottom.png
       alt: Underside view of the Street Board showing the chassis and drive packaging on SR125 wheels.
