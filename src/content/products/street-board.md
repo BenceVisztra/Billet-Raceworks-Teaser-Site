@@ -29,7 +29,7 @@ notice:
     final, production-ready parts.
   items:
     - Final construction is likely a carbon fibre unibody.
-    - A slimmed-down Project Endgame-style swingarm is under consideration; it has not been designed yet.
+    - The mounting brackets will either be adapted to ride-height-adjusting brackets for extra daily-use ground clearance, or swapped for a slim swingarm suspension. Send us a message about which would work best for you.
     - These renders are illustrative and do not represent final geometry.
 comparison:
   id: options
