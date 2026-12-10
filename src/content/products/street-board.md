@@ -1,5 +1,6 @@
 ---
 title: Street Board
+kind: board
 eyebrow: Street platform
 status: In development
 tagline: A 2-in-1 street raceboard with an 81 mm FTW race setup and a 125 mm Kegel-core daily setup, built on a low, narrow LDP-derived chassis.

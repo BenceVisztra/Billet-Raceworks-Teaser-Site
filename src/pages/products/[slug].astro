@@ -31,7 +31,9 @@ const exploreTarget = data.comparison
   : `#${data.sections[0]?.id ?? "main"}`;
 const exploreLabel = data.comparison
   ? "Explore the wheel setups"
-  : "Explore the platform";
+  : data.kind === "component"
+    ? "Explore the component"
+    : "Explore the platform";
 ---
 
 <BaseLayout title={data.title} description={data.summary}>
@@ -262,7 +264,9 @@ const exploreLabel = data.comparison
           {data.title} — {data.status.toLowerCase()}.
         </h2>
         <p class="mt-3 max-w-xl text-sm leading-relaxed text-muted">
-          Request build details, chassis availability, and timeline updates.
+          {data.kind === "component"
+            ? "Request component availability, compatibility, and timeline updates."
+            : "Request build details, chassis availability, and timeline updates."}
         </p>
       </div>
       <InquiryCTA product={data.title} label="Start an inquiry" />

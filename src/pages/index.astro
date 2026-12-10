@@ -5,9 +5,9 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import InquiryCTA from "../components/InquiryCTA.astro";
 import { withBase } from "../config/site";
 
-const products = (await getCollection("products")).sort((a, b) =>
-  a.data.title.localeCompare(b.data.title),
-);
+const products = (await getCollection("products"))
+  .filter((product) => product.data.kind === "board")
+  .sort((a, b) => a.data.title.localeCompare(b.data.title));
 
 if (products.length === 0) {
   throw new Error("No products found in the products collection.");
@@ -37,7 +37,7 @@ if (products.length === 0) {
           href={withBase("/products/")}
           class="inline-flex items-center justify-center gap-3 border border-accent bg-accent px-5 py-3 font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-bg transition-colors hover:border-accent-bright hover:bg-accent-bright"
         >
-          Compare platforms <span aria-hidden="true">→</span>
+          Compare products <span aria-hidden="true">→</span>
         </a>
         <InquiryCTA variant="ghost" label="Inquire" />
       </div>
@@ -140,7 +140,7 @@ if (products.length === 0) {
             href={withBase("/products/")}
             class="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-muted transition-colors hover:text-accent"
           >
-            All platforms <span aria-hidden="true">→</span>
+            All products <span aria-hidden="true">→</span>
           </a>
         </div>
       </div>

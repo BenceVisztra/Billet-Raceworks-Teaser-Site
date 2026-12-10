@@ -1,5 +1,6 @@
 ---
 title: Project Endgame
+kind: board
 eyebrow: Race chassis
 status: Testing phase
 tagline: A karting-derived electric raceboard built around real racing tires, a CNC-milled aluminium chassis, and motorsport-grade suspension geometry.

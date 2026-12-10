@@ -12,7 +12,7 @@ const products = (await getCollection("products")).sort((a, b) =>
 
 <BaseLayout
   title="Products"
-  description="Billet Raceworks electric raceboard platforms, chassis, and electronics configurations."
+  description="Billet Raceworks electric raceboard platforms, drivetrain components, and electronics configurations."
 >
   <section class="mx-auto max-w-6xl px-5 py-16 sm:px-8 lg:py-24">
     <p class="font-mono text-[11px] uppercase tracking-[0.22em] text-accent">
@@ -52,7 +52,7 @@ const products = (await getCollection("products")).sort((a, b) =>
                 {product.data.tagline}
               </p>
               <span class="mt-5 inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-text transition-colors group-hover:text-accent">
-                View platform <span aria-hidden="true">→</span>
+                View product <span aria-hidden="true">→</span>
               </span>
             </div>
           </a>

@@ -7,6 +7,7 @@ const products = defineCollection({
   schema: ({ image }) =>
     z.object({
       title: z.string(),
+      kind: z.enum(["board", "component"]).default("board"),
       eyebrow: z.string(),
       status: z.string(),
       tagline: z.string(),
