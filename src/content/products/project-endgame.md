@@ -79,7 +79,7 @@ sections:
       stress. The gear teeth are case hardened to 55–60 HRC for wear
       resistance, with a fixed 16.5:1 final ratio. The rear axle is designed to
       put down ~1 G of acceleration on 254 mm (10 in) tires. The board
-      typically runs an 80:20 or 75:25 power split: the front wheels contribute
+      typically runs a 20:80 or 25:75 power split: the front wheels contribute
       less traction under acceleration, and the rear wheels contribute less
       under braking. The 120 mm effective case diameter keeps clearance for
       off-road use, while the integrated 20 mm carbon fiber tube serves as a
