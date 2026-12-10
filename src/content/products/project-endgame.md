@@ -17,7 +17,7 @@ highlights:
   - value: 4WD
     label: Drive
     note: 4 inrunners / 4 Reachers, package dependent
-  - value: '2'
+  - value: '10–11" / 250–280 mm'
     label: Tire options
     note: Kart 10×4.5–5 / PMT 110/55R6.5
 sections:
@@ -25,16 +25,12 @@ sections:
     eyebrow: Chassis
     title: Billet structure, sealed electronics.
     body: >-
-      The chassis is CNC-milled from billet aluminium and paired with a
-      structural sheet metal enclosure. A torsion-box structure gives the
-      chassis zero torsional flex, so rider input translates directly into
-      turning. The result is direct, predictable, and consistent steering
-      response. Battery, controllers, and wiring sit inside the chassis,
-      keeping the top surface clear and mass low.
+      The chassis is CNC-milled from billet aluminium with a structural sheet
+      metal enclosure. A torsion-box structure gives it zero torsional flex, so
+      steering input reaches the trucks without the delay of a flexy deck. The
+      result is direct, predictable response, with the battery and controllers
+      kept inside the chassis and mass low.
     features:
-      - CNC-milled billet aluminium chassis and structural sheet metal enclosure
-      - Torsion-box chassis with zero torsional flex
-      - Direct, predictable, consistent steering response
       - Tito Duality trucks with Riptide bushings
       - 'Tire options: kart 10×4.5–5 / PMT 110/55R6.5 R'
       - Swingarm suspension provides precise, adaptive turning geometry
@@ -55,15 +51,11 @@ sections:
     body: >-
       Tire selection follows surface and ambient temperature. The 10×4.5–5
       kart tire is the high-grip option for abrasive surfaces when ambient
-      temperatures are 20 °C and above. Under optimal conditions, up to ~2 G
-      lateral grip has been measured using Mojo D5 for testing. The PMT
-      pocketbike 110/55R6.5 R slick is reserved for challenging conditions:
-      cold weather, indoor concrete tracks, and worn nonabrasive asphalt.
+      temperatures are 20 °C and above. The PMT pocketbike 110/55R6.5 R slick
+      is reserved for cold weather, indoor concrete tracks, and worn
+      nonabrasive asphalt.
     features:
-      - 'Kart tire: 10×4.5–5 — abrasive surfaces, ambient 20 °C and above'
       - 'Measured lateral grip: up to ~2 G, optimal conditions (Mojo D5)'
-      - 'PMT pocketbike slick: 110/55R6.5 R — cold, indoor concrete, worn nonabrasive asphalt'
-      - 'Tire choice follows surface and ambient temperature'
     imageLayout: grid
     images:
       - src: ../../assets/products/project-endgame/tires-kart.png
@@ -90,14 +82,8 @@ sections:
       handle and crashbar. The current design targets long-term operation with
       minimal servicing.
     features:
-      - 'Fixed final ratio: 16.5:1'
-      - 'Hybrid module: 1.25 high-speed stage / 1.75 high-torque stage'
-      - 'Case-hardened gear teeth: 55–60 HRC'
       - Designed for 40,000 rpm and 7 Nm input; 115 Nm output per drive
-      - 'Rear axle acceleration target: ~1 G'
-      - 'Typical power split: 80:20 / 75:25 front/rear'
       - 'Theoretical top speed: ~100–110 km/h on 254 mm (10 in) tires'
-      - 120 mm effective case diameter for off-road ground clearance
       - 240 mm Tito Duality trucks; Tito Systems kart hubs as output
       - 'Primary motor: TP Power 5870 (58 × 122 mm), 490 Kv'
       - 'Theoretical service life: ~60,000 km (gear wear and bearings)'
@@ -119,15 +105,10 @@ sections:
       lower-than-usual truck angle for most of the time; steering forces
       preload the suspension and increase truck angle to provide turn-in in
       high-G corners. This allows a stable low-angle setup without giving up
-      turning. More weight in a corner means more turning, and compression or
-      decompression into and out of a corner fine-tunes the line. The effect is
-      opposite to slip-angle generation and benefits predictability and
-      precision with low-slip tires such as kart tires.
+      turning. The effect is opposite to slip-angle generation and benefits
+      predictability and precision with low-slip tires such as kart tires.
     features:
       - Billet swingarm with a serviceable pivot
-      - Emulates mountainboard tip-angle flex without torsional flex
-      - 'Low truck angle for most riding; increases under steering load'
-      - Stable low-angle setup without sacrificing turn-in
       - Compression and decompression intuitively fine-tune the corner line
       - Suspension stiffness is adjustable by a simple bushing change
     imageLayout: grid
@@ -142,13 +123,11 @@ sections:
     eyebrow: Packaging
     title: Built around the pack.
     body: >-
-      The chassis is built around a 20S6P tabless-cell pack with welded copper
-      interconnects. Controllers and wiring are distributed front and rear
-      inside the enclosure.
+      The chassis is built around a high-current tabless-cell pack. Controllers
+      and wiring are distributed front and rear inside the enclosure.
     features:
       - 20S6P tabless-cell battery
       - Welded copper interconnects
-      - Electronics distributed inside the chassis
       - No external top-mounted enclosure
     imageLayout: stack
     images:
@@ -178,14 +157,12 @@ electronics:
         - 'Electronics headroom target: rider is the limit, not the board'
         - Full throttle intentionally difficult to reach, even for experts
         - Motor temperature headroom retained under race use
-        - 'Custom ESC, expected 2027 H2'
     - name: Pro race package
       subtitle: Short and medium tracks
       items:
         - 'Motor controllers limited to ~250 A battery current (~20 kW)'
         - '~0.7 G 4WD acceleration'
         - '~80 km/h top speed'
-        - 'Custom ESC, expected 2027 H2'
 timeline:
   eyebrow: Expected timeline
   title: From chassis production to the full package.
@@ -193,9 +170,6 @@ timeline:
     The chassis is in the testing phase. Production starts after the CNC mill
     moves to the new workshop in Q1 2027. Dates below are expected targets and
     may shift as testing progresses.
-  note: >-
-    ABS, traction control, and torque vectoring require the full telemetry
-    package and custom ESCs.
   items:
     - date: Mid-February 2027
       title: Bare / rolling chassis preorders open

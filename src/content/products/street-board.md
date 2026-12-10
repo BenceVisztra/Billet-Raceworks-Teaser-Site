@@ -48,42 +48,33 @@ comparison:
       alt: Front three-quarter view of the Street Board on 81 mm La Paulade FTW wheels.
       body: >-
         The pure-performance setup and the intended basis for the spec race
-        series. Low to the ground, direct, and built around a race-focused PU
-        wheel.
+        series. Direct and built around a race-focused PU wheel.
       features:
         - 81 mm La Paulade FTW wheels
-        - Spec race series intent
         - Lowest ride height of the two setups
-        - Race-focused PU construction
     - tag: Daily
       name: SR125
       subtitle: Radium SR125
       image: ../../assets/products/street-sr125/sr125-front.png
       alt: Front three-quarter view of the Street Board on 125 mm Radium SR125 Kegel-core wheels.
       body: >-
-        The daily setup: more comfort and predictable grip from a 125 mm
-        Kegel-core wheel, with a quick rebuild between configurations.
+        The daily setup: more comfort and predictable grip from a Kegel-core
+        wheel, with a quick rebuild between configurations.
       features:
         - 125 mm Radium SR125 wheels
-        - Kegel core
         - Other Kegel-core sizes supported
-        - Daily comfort and reliable grip
 sections:
   - id: chassis
     eyebrow: Chassis & geometry
     title: Low, narrow, LDP-derived.
     body: >-
-      The chassis is built around race-optimized geometry: a low ride height,
-      a narrow truck stance, and LDP-style construction. The target is
-      stability at speed without giving up turn-in. Trucks are a collaboration
-      with Tito Systems.
+      The chassis is built around race-optimized geometry for the two wheel
+      systems. The target is stability at speed without giving up turn-in.
     features:
-      - Race-optimized geometry
       - Low ride height
       - Narrow truck stance
       - LDP-style construction
       - Tito Systems truck collaboration
-      - "Handling targets: stability and manoeuvrability"
     imageLayout: stack
     images:
       - src: ../../assets/products/street-ftw81/ftw-side.png
@@ -96,12 +87,10 @@ sections:
     eyebrow: Drivetrain
     title: Reacher 6475. Two compact stages.
     body: >-
-      Reacher 6475 motors run through super-compact two-stage gear drives. The
-      2.59–4.25 ratio range is sized to reach roughly 60 km/h at 85% duty cycle
-      on a full charge with either wheel setup.
+      The drivetrain uses a super-compact two-stage reduction to keep the rear
+      package tight while reaching the target street speed.
     features:
       - Reacher 6475 motors, 152 kV
-      - Super-compact two-stage gear drives
       - 2.59–4.25:1 ratio range
       - ~60 km/h target at 85% duty, full charge
     imageLayout: grid
@@ -120,21 +109,19 @@ sections:
     eyebrow: Ride targets
     title: Medium-high power, low mass.
     body: >-
-      The target is medium-high street power in a relatively lightweight
-      package, with acceleration set around 0.5 G. Final output and tuning will
-      be confirmed after testing.
+      The target is usable street power in a compact package. Final output and
+      tuning will be confirmed after testing.
     features:
       - ~0.5 G target acceleration — testing pending
-      - Medium-high street power
+      - Medium-high street power target
       - Lightweight construction target
       - Stable at speed, quick to transition
 electronics:
   eyebrow: Power & control
   title: Custom ESCs in development.
   body: >-
-    The battery is still being decided between 18S2P and 20S2P. Custom ESCs are
-    in development with adaptive, equal acceleration for every racer — a core
-    requirement for the planned spec series.
+    Battery architecture and ESC tuning are still being finalized ahead of
+    testing.
   note: >-
     ~0.5 G is a target, not a confirmed output. Battery, ESC, and drivetrain
     specifications are subject to change.
