@@ -3,7 +3,7 @@ title: Open Race
 eyebrow: Race chassis
 status: In development
 tagline: A karting-derived electric raceboard built around real racing tires, a CNC-milled aluminium chassis, and motorsport-grade suspension geometry.
-summary: Open Race is a competition platform built as one system — karting tires, a structural billet chassis, and load-reactive truck geometry. Electronics are enclosed inside the deck, with a 20S6P tabless battery on tap.
+summary: Open Race is a competition platform built as one system — condition-specific race tires, a structural billet chassis, and load-reactive truck geometry. Electronics are enclosed inside the deck, with a 20S6P tabless battery on tap.
 heroImage: ../../assets/products/open-race/open-race-complete.png
 heroAlt: Top view of the complete Open Race board with a billet aluminium chassis, karting race tires, and gold anodized hubs.
 heroCaption: Open Race — complete assembly.
@@ -17,9 +17,9 @@ highlights:
   - value: 4WD
     label: Drive
     note: 4 inrunners / 4 Reachers, package dependent
-  - value: 10×4.5–5
-    label: Karting race tires
-    note: Karting spec
+  - value: '2'
+    label: Tire options
+    note: Kart 10×4.5–5 / PMT 110/55R6.5
 sections:
   - id: chassis
     eyebrow: Chassis
@@ -36,7 +36,7 @@ sections:
       - Torsion-box chassis with zero torsional flex
       - Direct, predictable, consistent steering response
       - Tito Duality trucks with Riptide bushings
-      - Karting racing tires — 10×4.5–5
+      - 'Tire options: kart 10×4.5–5 / PMT 110/55R6.5 R'
       - No top-mounted electronics
     imageLayout: stack
     images:
@@ -49,6 +49,21 @@ sections:
       - src: ../../assets/products/open-race/open-race-chassis-trucks-front.png
         alt: Front view of the Open Race chassis with Tito Duality trucks.
         caption: Front truck assembly.
+  - id: tires
+    eyebrow: Tires
+    title: Two tire options.
+    body: >-
+      Tire selection follows surface and ambient temperature. The 10×4.5–5
+      kart tire is the high-grip option for abrasive surfaces when ambient
+      temperatures are 20 °C and above. Under optimal conditions, up to ~2 G
+      (19.6 m/s²) lateral grip has been measured using Mojo D5 for testing. The
+      PMT pocketbike 110/55R6.5 R slick is reserved for challenging conditions:
+      cold weather, indoor concrete tracks, and worn nonabrasive asphalt.
+    features:
+      - 'Kart tire: 10×4.5–5 — abrasive surfaces, ambient 20 °C and above'
+      - 'Measured lateral grip: up to ~2 G (19.6 m/s²), optimal conditions (Mojo D5)'
+      - 'PMT pocketbike slick: 110/55R6.5 R — cold, indoor concrete, worn nonabrasive asphalt'
+      - 'Tire choice follows surface and ambient temperature'
   - id: gear-drive
     eyebrow: Drivetrain
     title: Two-stage gear drive.
@@ -141,7 +156,7 @@ electronics:
       subtitle: Top riders only
       items:
         - 'Battery current target: 400–600 A (~32–48 kW)'
-        - '~100–110 km/h top speed'
+        - '~100–110 km/h top speed on 254 mm kart tires'
         - 'Electronics headroom target: rider is the limit, not the board'
         - Full throttle intentionally difficult to reach, even for experts
         - Motor temperature headroom retained under race use
