@@ -16,7 +16,7 @@ highlights:
     note: Tabless cells / copper interconnects
   - value: 4WD
     label: Drive
-    note: Four inrunner motors
+    note: 4 inrunners / 4 Reachers, package dependent
   - value: 10×4.5–5
     label: Karting race tires
     note: Karting spec
