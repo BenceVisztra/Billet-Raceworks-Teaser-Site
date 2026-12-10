@@ -50,14 +50,16 @@ sections:
     body: >-
       A compact two-stage reduction developed for the Open Race platform. The
       hybrid-module gear train uses a 1.25 module high-speed stage and a 1.75
-      module high-torque stage to balance tooth stress, with a fixed 16.5:1
-      final ratio. The 120 mm effective case diameter keeps clearance for
+      module high-torque stage to balance tooth stress. The gear teeth are case
+      hardened to 55–60 HRC for wear resistance, with a fixed 16.5:1 final
+      ratio. The 120 mm effective case diameter keeps clearance for
       off-road use, while the integrated 20 mm carbon fiber tube serves as a
       handle and crashbar. The current design targets long-term operation with
       minimal servicing.
     features:
       - 'Fixed final ratio: 16.5:1'
       - 'Hybrid module: 1.25 high-speed stage / 1.75 high-torque stage'
+      - 'Case-hardened gear teeth: 55–60 HRC'
       - Designed for 40,000 rpm and 7 Nm input; 115 Nm output per drive
       - Designed around ~1 G (9.81 m/s²), 2WD, and 254 mm (10 in) tires
       - 'Theoretical top speed: ~100–110 km/h on 254 mm (10 in) tires'
