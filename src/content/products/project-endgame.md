@@ -202,8 +202,8 @@ timeline:
     - date: End of March 2027
       title: Chassis shipping begins
       body: >-
-        Chassis are expected to start shipping, with support to fit the
-        telemetry package once it is released.
+        First chassis orders are expected to start shipping, with support to
+        fit the telemetry package once it is released.
     - date: Q2 2027
       title: Telemetry package enters testing
       body: >-
