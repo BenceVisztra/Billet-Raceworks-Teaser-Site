@@ -17,7 +17,7 @@ highlights:
   - value: "~60 km/h"
     label: Top speed
     note: 85% duty, full charge
-  - value: 2-stage
+  - value: 2WD
     label: Drivetrain
     note: Reacher 6475 / 152 kV
   - value: 80–125 mm
