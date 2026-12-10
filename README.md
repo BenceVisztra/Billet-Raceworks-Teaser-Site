@@ -27,10 +27,9 @@ Markdown file so Astro can optimize them.
 
 ## Deployment
 
-Pushes to `main` build and deploy the site with GitHub Pages via
-`.github/workflows/deploy.yml`.
+Pushes to `main` deploy to two targets:
 
-Enable Pages once in the repository under **Settings → Pages → Build and
-deployment → Source: GitHub Actions**. The site is published at:
+- **Netlify** — builds from `netlify.toml` (`npm run build`, publish `dist`) and serves the custom domain `https://billetraceworks.eu/`.
+- **GitHub Pages** — builds via `.github/workflows/deploy.yml` at `https://bencevisztra.github.io/Billet-Raceworks-Teaser-Site/`.
 
-`https://bencevisztra.github.io/Billet-Raceworks-Teaser-Site/`
+GitHub Pages requires **Settings → Pages → Build and deployment → Source: GitHub Actions**.
