@@ -112,15 +112,23 @@ sections:
         caption: Two-stage gear train — 1.25 module high-speed stage and 1.75 module high-torque stage.
   - id: swingarm
     eyebrow: Suspension geometry
-    title: Turn-in that builds with load.
+    title: Low angle, more turn under load.
     body: >-
-      The truck-angle-altering swingarms rotate the hanger as cornering load
-      builds. Steering angle increases when the board is loaded, without making
-      the platform nervous at rest.
+      The swingarms emulate the tip-angle flex of a mountainboard deck while
+      the rigid chassis eliminates torsional flex. The main benefit is a
+      lower-than-usual truck angle for most of the time; steering forces
+      preload the suspension and increase truck angle to provide turn-in in
+      high-G corners. This allows a stable low-angle setup without giving up
+      turning. More weight in a corner means more turning, and compression or
+      decompression into and out of a corner fine-tunes the line. The effect is
+      opposite to slip-angle generation and benefits precision with low-slip
+      tires such as kart tires.
     features:
       - Billet swingarm with a serviceable pivot
-      - Truck angle changes under cornering load
-      - More turn-in at the limit
+      - Emulates mountainboard tip-angle flex without torsional flex
+      - 'Low truck angle for most riding; increases under steering load'
+      - Stable low-angle setup without sacrificing turn-in
+      - Compression and decompression fine-tune the corner line
       - Red Riptide bushing interface
     imageLayout: grid
     images:
