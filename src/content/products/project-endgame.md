@@ -129,7 +129,7 @@ sections:
       - 'Low truck angle for most riding; increases under steering load'
       - Stable low-angle setup without sacrificing turn-in
       - Compression and decompression intuitively fine-tune the corner line
-      - Red Riptide bushing interface
+      - Suspension stiffness is adjustable by a simple bushing change
     imageLayout: grid
     images:
       - src: ../../assets/products/project-endgame/project-endgame-swingarm.png
