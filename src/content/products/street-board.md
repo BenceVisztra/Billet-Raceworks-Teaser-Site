@@ -93,6 +93,7 @@ sections:
       - Reacher 6475 motors, 152 kV
       - 2.59–4.25:1 ratio range
       - ~60 km/h target at 85% duty, full charge
+      - 60 mm effective casing diameter — usable ground clearance even with 81 mm wheels
     imageLayout: grid
     images:
       - src: ../../assets/products/street-ftw81/ftw-back.png
