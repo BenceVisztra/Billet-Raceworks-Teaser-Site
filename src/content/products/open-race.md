@@ -44,6 +44,36 @@ sections:
       - src: ../../assets/products/open-race/open-race-chassis-trucks-front.png
         alt: Front view of the Open Race chassis with Tito Duality trucks.
         caption: Front truck assembly.
+  - id: gear-drive
+    eyebrow: Drivetrain
+    title: Two-stage gear drive.
+    body: >-
+      A compact two-stage reduction developed for the Open Race platform. The
+      hybrid-module gear train uses a 1.25 module high-speed stage and a 1.75
+      module high-torque stage to balance tooth stress, with a fixed 16.5:1
+      final ratio. The 120 mm effective case diameter keeps clearance for
+      off-road use, while the integrated 20 mm carbon fiber tube serves as a
+      handle and crashbar. The current design targets long-term operation with
+      minimal servicing.
+    features:
+      - 'Fixed final ratio: 16.5:1'
+      - 'Hybrid module: 1.25 high-speed stage / 1.75 high-torque stage'
+      - Designed for 40,000 rpm and 7 Nm input; 115 Nm output per drive
+      - Designed around ~1 G (9.81 m/s²), 2WD, and 254 mm (10 in) tires
+      - 'Theoretical top speed: ~100–110 km/h on 254 mm (10 in) tires'
+      - 120 mm effective case diameter for off-road ground clearance
+      - 240 mm Tito Duality trucks; Tito Systems kart hubs as output
+      - 'Primary motor: TP Power 5870 (58 × 122 mm), 490 Kv'
+      - 'Theoretical service life: ~60,000 km (gear wear and bearings)'
+      - 'Recommended grease change: every ~2,000–3,000 km'
+    imageLayout: grid
+    images:
+      - src: ../../assets/products/open-gd/externals.png
+        alt: Exterior view of the Open Race two-stage gear drive with a black TP Power motor, billet aluminium case, carbon fiber crashbar, and Tito kart hub output.
+        caption: Complete gear drive — motor, case, handle/crashbar, and kart hub output.
+      - src: ../../assets/products/open-gd/internals.png
+        alt: Cutaway view of the two-stage gear drive showing the high-speed and high-torque gear stages inside the billet case.
+        caption: Two-stage gear train — 1.25 module high-speed stage and 1.75 module high-torque stage.
   - id: swingarm
     eyebrow: Suspension geometry
     title: Turn-in that builds with load.
