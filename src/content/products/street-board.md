@@ -14,9 +14,9 @@ highlights:
   - value: 18S2P / 20S2P
     label: Battery
     note: Final configuration TBD
-  - value: "~60 km/h"
+  - value: 60 km/h
     label: Top speed
-    note: 85% duty, full charge
+    note: 85% duty, full charge, FTW wheels, 14T pinion
   - value: 2WD
     label: Drivetrain
     note: Reacher 6475 / 152 kV
