@@ -48,17 +48,19 @@ sections:
     eyebrow: Drivetrain
     title: Two-stage gear drive.
     body: >-
-      A compact two-stage reduction developed for the Open Race platform. The
-      hybrid-module gear train uses a 1.25 module high-speed stage and a 1.75
-      module high-torque stage to balance tooth stress. The gear teeth are case
-      hardened to 55–60 HRC for wear resistance, with a fixed 16.5:1 final
-      ratio. The rear axle is designed to put down ~1 G (9.81 m/s²) of
-      acceleration on 254 mm (10 in) tires. The board typically runs an 80:20
-      or 75:25 power split: the front wheels contribute less traction under
-      acceleration, and the rear wheels contribute less under braking. The
-      120 mm effective case diameter keeps clearance for off-road use, while
-      the integrated 20 mm carbon fiber tube serves as a handle and crashbar.
-      The current design targets long-term operation with minimal servicing.
+      A compact two-stage reduction developed for the Open Race platform and
+      reserved for the Expert race package; the Pro race package uses a simpler
+      drive system. The hybrid-module gear train uses a 1.25 module high-speed
+      stage and a 1.75 module high-torque stage to balance tooth stress. The
+      gear teeth are case hardened to 55–60 HRC for wear resistance, with a
+      fixed 16.5:1 final ratio. The rear axle is designed to put down ~1 G
+      (9.81 m/s²) of acceleration on 254 mm (10 in) tires. The board typically
+      runs an 80:20 or 75:25 power split: the front wheels contribute less
+      traction under acceleration, and the rear wheels contribute less under
+      braking. The 120 mm effective case diameter keeps clearance for off-road
+      use, while the integrated 20 mm carbon fiber tube serves as a handle and
+      crashbar. The current design targets long-term operation with minimal
+      servicing.
     features:
       - 'Fixed final ratio: 16.5:1'
       - 'Hybrid module: 1.25 high-speed stage / 1.75 high-torque stage'
@@ -134,6 +136,7 @@ electronics:
       subtitle: Top riders only
       items:
         - 'Battery current target: 400–600 A (~32–48 kW)'
+        - '~100–110 km/h top speed'
         - 'Electronics headroom target: rider is the limit, not the board'
         - Full throttle intentionally difficult to reach, even for experts
         - Motor temperature headroom retained under race use
