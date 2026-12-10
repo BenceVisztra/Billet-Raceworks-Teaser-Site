@@ -6,7 +6,9 @@ import { withBase } from "../config/site";
 import HighlightStrip from "../components/HighlightStrip.astro";
 import InquiryCTA from "../components/InquiryCTA.astro";
 
-const [product] = await getCollection("products");
+const [product] = (await getCollection("products")).sort((a, b) =>
+  a.data.title.localeCompare(b.data.title),
+);
 
 if (!product) {
   throw new Error("No products found in the products collection.");

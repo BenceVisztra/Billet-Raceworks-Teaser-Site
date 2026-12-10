@@ -1,0 +1,22 @@
+---
+import { withBase } from "../../config/site";
+
+// Legacy URL for the platform renamed to Project Endgame.
+const target = withBase("/products/project-endgame/");
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="refresh" content={`0; url=${target}`} />
+    <title>Project Endgame — Billet Raceworks</title>
+  </head>
+  <body>
+    <p>
+      This page has moved to <a href={target}>Project Endgame</a>.
+    </p>
+  </body>
+</html>

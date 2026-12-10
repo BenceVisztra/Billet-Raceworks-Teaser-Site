@@ -1,12 +1,12 @@
 ---
-title: Open Race
+title: Project Endgame
 eyebrow: Race chassis
 status: In development
 tagline: A karting-derived electric raceboard built around real racing tires, a CNC-milled aluminium chassis, and motorsport-grade suspension geometry.
-summary: Open Race is a competition platform built as one system — condition-specific race tires, a structural billet chassis, and load-reactive truck geometry. Electronics are enclosed inside the deck, with a 20S6P tabless battery on tap.
-heroImage: ../../assets/products/open-race/open-race-complete.png
-heroAlt: Top view of the complete Open Race board with a billet aluminium chassis, karting race tires, and gold anodized hubs.
-heroCaption: Open Race — complete assembly.
+summary: Project Endgame is a competition platform built as one system — condition-specific race tires, a structural billet chassis, and load-reactive truck geometry. Electronics are enclosed inside the deck, with a 20S6P tabless battery on tap.
+heroImage: ../../assets/products/project-endgame/project-endgame-complete.png
+heroAlt: Top view of the complete Project Endgame board with a billet aluminium chassis, karting race tires, and gold anodized hubs.
+heroCaption: Project Endgame — complete assembly.
 highlights:
   - value: 20–48 kW
     label: Peak power
@@ -40,14 +40,14 @@ sections:
       - No top-mounted electronics
     imageLayout: stack
     images:
-      - src: ../../assets/products/open-race/open-race-chassis-gear-drive.png
-        alt: Side view of the Open Race chassis with front and rear gear drives fitted.
+      - src: ../../assets/products/project-endgame/project-endgame-chassis-gear-drive.png
+        alt: Side view of the Project Endgame chassis with front and rear gear drives fitted.
         caption: Chassis with gear drives.
-      - src: ../../assets/products/open-race/open-race-chassis-trucks-side.png
-        alt: Side profile of the Open Race chassis with trucks fitted.
+      - src: ../../assets/products/project-endgame/project-endgame-chassis-trucks-side.png
+        alt: Side profile of the Project Endgame chassis with trucks fitted.
         caption: Truck side profile.
-      - src: ../../assets/products/open-race/open-race-chassis-trucks-front.png
-        alt: Front view of the Open Race chassis with Tito Duality trucks.
+      - src: ../../assets/products/project-endgame/project-endgame-chassis-trucks-front.png
+        alt: Front view of the Project Endgame chassis with Tito Duality trucks.
         caption: Front truck assembly.
   - id: tires
     eyebrow: Tires
@@ -66,29 +66,29 @@ sections:
       - 'Tire choice follows surface and ambient temperature'
     imageLayout: grid
     images:
-      - src: ../../assets/products/open-race/tires-kart.png
-        alt: Open Race rear axle fitted with 10×4.5–5 kart tires outdoors.
+      - src: ../../assets/products/project-endgame/tires-kart.png
+        alt: Project Endgame rear axle fitted with 10×4.5–5 kart tires outdoors.
         caption: Kart tires — 10×4.5–5.
-      - src: ../../assets/products/open-race/tires-pmt.png
-        alt: Open Race rear axle fitted with PMT 110/55R6.5 R pocketbike slick tires indoors.
+      - src: ../../assets/products/project-endgame/tires-pmt.png
+        alt: Project Endgame rear axle fitted with PMT 110/55R6.5 R pocketbike slick tires indoors.
         caption: PMT pocketbike slicks — 110/55R6.5 R.
   - id: gear-drive
     eyebrow: Drivetrain
     title: Two-stage gear drive.
     body: >-
-      A compact two-stage reduction developed for the Open Race platform and
-      reserved for the Expert race package; the Pro race package uses a simpler
-      drive system. The hybrid-module gear train uses a 1.25 module high-speed
-      stage and a 1.75 module high-torque stage to balance tooth stress. The
-      gear teeth are case hardened to 55–60 HRC for wear resistance, with a
-      fixed 16.5:1 final ratio. The rear axle is designed to put down ~1 G of
-      acceleration on 254 mm (10 in) tires. The board typically
-      runs an 80:20 or 75:25 power split: the front wheels contribute less
-      traction under acceleration, and the rear wheels contribute less under
-      braking. The 120 mm effective case diameter keeps clearance for off-road
-      use, while the integrated 20 mm carbon fiber tube serves as a handle and
-      crashbar. The current design targets long-term operation with minimal
-      servicing.
+      A compact two-stage reduction developed for the Project Endgame platform
+      and reserved for the Expert race package; the Pro race package uses a
+      simpler drive system. The hybrid-module gear train uses a 1.25 module
+      high-speed stage and a 1.75 module high-torque stage to balance tooth
+      stress. The gear teeth are case hardened to 55–60 HRC for wear
+      resistance, with a fixed 16.5:1 final ratio. The rear axle is designed to
+      put down ~1 G of acceleration on 254 mm (10 in) tires. The board
+      typically runs an 80:20 or 75:25 power split: the front wheels contribute
+      less traction under acceleration, and the rear wheels contribute less
+      under braking. The 120 mm effective case diameter keeps clearance for
+      off-road use, while the integrated 20 mm carbon fiber tube serves as a
+      handle and crashbar. The current design targets long-term operation with
+      minimal servicing.
     features:
       - 'Fixed final ratio: 16.5:1'
       - 'Hybrid module: 1.25 high-speed stage / 1.75 high-torque stage'
@@ -105,7 +105,7 @@ sections:
     imageLayout: grid
     images:
       - src: ../../assets/products/open-gd/externals.png
-        alt: Exterior view of the Open Race two-stage gear drive with a black TP Power motor, billet aluminium case, carbon fiber crashbar, and Tito kart hub output.
+        alt: Exterior view of the Project Endgame two-stage gear drive with a black TP Power motor, billet aluminium case, carbon fiber crashbar, and Tito kart hub output.
         caption: Complete gear drive — motor, case, handle/crashbar, and kart hub output.
       - src: ../../assets/products/open-gd/internals.png
         alt: Cutaway view of the two-stage gear drive showing the high-speed and high-torque gear stages inside the billet case.
@@ -132,11 +132,11 @@ sections:
       - Red Riptide bushing interface
     imageLayout: grid
     images:
-      - src: ../../assets/products/open-race/open-race-swingarm.png
+      - src: ../../assets/products/project-endgame/project-endgame-swingarm.png
         alt: Billet aluminium swingarm with red bushing and pivot.
         caption: Swingarm — pivot and bushing.
-      - src: ../../assets/products/open-race/open-race-swingarm-onboard.png
-        alt: Swingarm mounted to the Open Race chassis.
+      - src: ../../assets/products/project-endgame/project-endgame-swingarm-onboard.png
+        alt: Swingarm mounted to the Project Endgame chassis.
         caption: Swingarm mounted to the chassis.
   - id: internals
     eyebrow: Packaging
@@ -152,8 +152,8 @@ sections:
       - No external top-mounted enclosure
     imageLayout: stack
     images:
-      - src: ../../assets/products/open-race/open-race-internals.png
-        alt: Open Race chassis internals showing battery cells and electronics packaged inside the deck.
+      - src: ../../assets/products/project-endgame/project-endgame-internals.png
+        alt: Project Endgame chassis internals showing battery cells and electronics packaged inside the deck.
         caption: 20S6P pack and electronics inside the chassis.
 electronics:
   eyebrow: Electronics
