@@ -187,9 +187,10 @@ electronics:
 developer:
   name: Bence Visztra
   bio: >-
-    Professional racer and engineer. Multiple racing podiums inform the
-    platform's geometry and packaging.
+    Professional racer and engineer. 2026 XERACE season champion with multiple
+    podium finishes; race experience informs the platform's geometry and
+    packaging.
   image: ../../assets/extra pictures/trophy.jpg
-  imageAlt: Bence Visztra holding a trophy on a race podium.
-  imageCaption: Race podium — trophy.
+  imageAlt: Bence Visztra holding the 2026 XERACE season championship trophy on a race podium, with an Open category Pro package prototype board.
+  imageCaption: 2026 XERACE season championship trophy — Open category Pro package prototype on the podium.
 ---
