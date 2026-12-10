@@ -172,9 +172,9 @@ gallery:
 developer:
   name: Bence Visztra
   bio: >-
-    Professional racer and engineer. 2026 XERACE season champion with multiple
-    podium finishes; race experience informs the platform's geometry and
-    packaging.
+    Professional racer and engineer. 2026 XERACE season champion with many
+    podium finishes; extensive race experience informs the platform's
+    geometry.
   image: ../../assets/extra pictures/trophy.jpg
   imageAlt: Bence Visztra holding the 2026 XERACE season championship trophy on a race podium.
   imageCaption: 2026 XERACE season championship trophy.
