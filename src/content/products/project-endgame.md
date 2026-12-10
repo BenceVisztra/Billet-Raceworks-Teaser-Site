@@ -9,17 +9,20 @@ heroAlt: Top view of the complete Project Endgame board with a billet aluminium 
 heroCaption: Project Endgame — complete assembly.
 highlights:
   - value: 20–48 kW
-    label: Peak power
+    label: Power
     note: Package dependent
   - value: 20S6P
-    label: Battery architecture
+    label: Battery
     note: Tabless cells / copper interconnects
+  - value: 80–110 km/h
+    label: Top speed
+    note: Package dependent
   - value: 4WD
-    label: Drive
-    note: 4 inrunners / 4 Reachers, package dependent
-  - value: '10–11" / 250–280 mm'
-    label: Tire options
-    note: Kart 10×4.5–5 / PMT 110/55R6.5
+    label: Drivetrain
+    note: 4 inrunners / 4 Reachers
+  - value: 250–280 mm
+    label: Wheel size
+    note: 10–11 in / kart / PMT
 sections:
   - id: chassis
     eyebrow: Chassis

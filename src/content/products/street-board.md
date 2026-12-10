@@ -8,18 +8,21 @@ heroImage: ../../assets/products/street-ftw81/ftw-back-side.png
 heroAlt: Rear three-quarter view of the Street Board in its FTW 81 configuration, with a billet aluminium chassis and blue urethane wheels.
 heroCaption: Development render — FTW 81 setup.
 highlights:
+  - value: 8–10 kW
+    label: Power
+    note: Target output
+  - value: 18S2P / 20S2P
+    label: Battery
+    note: Final configuration TBD
   - value: "~60 km/h"
-    label: Target top speed
+    label: Top speed
     note: 85% duty, full charge
-  - value: 2.59–4.25
-    label: Two-stage gear ratio
-    note: Compact gear drives
-  - value: 0.5 G adaptive acceleration
-    label: Reacher 6475 motors
-    note: Street drivetrain
-  - value: 81 / 125
-    label: mm wheel options
-    note: FTW / SR125
+  - value: 2-stage
+    label: Drivetrain
+    note: Reacher 6475 / 152 kV
+  - value: 80–125 mm
+    label: Wheel size
+    note: FTW 81 / SR125
 notice:
   eyebrow: Development status
   title: Development state.
