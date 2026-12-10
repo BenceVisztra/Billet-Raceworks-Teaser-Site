@@ -56,12 +56,12 @@ sections:
       Tire selection follows surface and ambient temperature. The 10×4.5–5
       kart tire is the high-grip option for abrasive surfaces when ambient
       temperatures are 20 °C and above. Under optimal conditions, up to ~2 G
-      (19.6 m/s²) lateral grip has been measured using Mojo D5 for testing. The
-      PMT pocketbike 110/55R6.5 R slick is reserved for challenging conditions:
+      lateral grip has been measured using Mojo D5 for testing. The PMT
+      pocketbike 110/55R6.5 R slick is reserved for challenging conditions:
       cold weather, indoor concrete tracks, and worn nonabrasive asphalt.
     features:
       - 'Kart tire: 10×4.5–5 — abrasive surfaces, ambient 20 °C and above'
-      - 'Measured lateral grip: up to ~2 G (19.6 m/s²), optimal conditions (Mojo D5)'
+      - 'Measured lateral grip: up to ~2 G, optimal conditions (Mojo D5)'
       - 'PMT pocketbike slick: 110/55R6.5 R — cold, indoor concrete, worn nonabrasive asphalt'
       - 'Tire choice follows surface and ambient temperature'
   - id: gear-drive
@@ -73,8 +73,8 @@ sections:
       drive system. The hybrid-module gear train uses a 1.25 module high-speed
       stage and a 1.75 module high-torque stage to balance tooth stress. The
       gear teeth are case hardened to 55–60 HRC for wear resistance, with a
-      fixed 16.5:1 final ratio. The rear axle is designed to put down ~1 G
-      (9.81 m/s²) of acceleration on 254 mm (10 in) tires. The board typically
+      fixed 16.5:1 final ratio. The rear axle is designed to put down ~1 G of
+      acceleration on 254 mm (10 in) tires. The board typically
       runs an 80:20 or 75:25 power split: the front wheels contribute less
       traction under acceleration, and the rear wheels contribute less under
       braking. The 120 mm effective case diameter keeps clearance for off-road
@@ -86,7 +86,7 @@ sections:
       - 'Hybrid module: 1.25 high-speed stage / 1.75 high-torque stage'
       - 'Case-hardened gear teeth: 55–60 HRC'
       - Designed for 40,000 rpm and 7 Nm input; 115 Nm output per drive
-      - 'Rear axle acceleration target: ~1 G (9.81 m/s²)'
+      - 'Rear axle acceleration target: ~1 G'
       - 'Typical power split: 80:20 / 75:25 front/rear'
       - 'Theoretical top speed: ~100–110 km/h on 254 mm (10 in) tires'
       - 120 mm effective case diameter for off-road ground clearance
@@ -165,7 +165,7 @@ electronics:
       subtitle: Short and medium tracks
       items:
         - 'Motor controllers limited to ~250 A battery current (~20 kW)'
-        - '~0.7 G (6.87 m/s²) 4WD acceleration'
+        - '~0.7 G 4WD acceleration'
         - '~80 km/h top speed'
         - 'Custom ESC, expected 2027 H2'
 developer:
