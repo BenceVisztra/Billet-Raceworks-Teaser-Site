@@ -37,7 +37,7 @@ sections:
       - Direct, predictable, consistent steering response
       - Tito Duality trucks with Riptide bushings
       - 'Tire options: kart 10×4.5–5 / PMT 110/55R6.5 R'
-      - No top-mounted electronics
+      - Swingarm suspension provides precise, adaptive turning geometry
     imageLayout: stack
     images:
       - src: ../../assets/products/project-endgame/project-endgame-chassis-gear-drive.png
