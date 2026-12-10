@@ -92,6 +92,26 @@ const products = defineCollection({
             .min(1),
         })
         .optional(),
+      timeline: z
+        .object({
+          id: z.string().default("timeline"),
+          eyebrow: z.string(),
+          title: z.string(),
+          body: z.string(),
+          note: z.string().optional(),
+          items: z
+            .array(
+              z.object({
+                date: z.string(),
+                title: z.string(),
+                body: z.string(),
+              }),
+            )
+            .min(1),
+          ctaText: z.string().optional(),
+          ctaLabel: z.string().optional(),
+        })
+        .optional(),
       gallery: z
         .object({
           eyebrow: z.string().default("Gallery"),

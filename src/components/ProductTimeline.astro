@@ -1,0 +1,83 @@
+---
+import InquiryCTA from "./InquiryCTA.astro";
+
+interface TimelineItem {
+  date: string;
+  title: string;
+  body: string;
+}
+
+interface Props {
+  id: string;
+  eyebrow: string;
+  title: string;
+  body: string;
+  note?: string;
+  items: TimelineItem[];
+  ctaText?: string;
+  ctaLabel?: string;
+  product: string;
+}
+
+const {
+  id,
+  eyebrow,
+  title,
+  body,
+  note,
+  items,
+  ctaText,
+  ctaLabel,
+  product,
+} = Astro.props;
+---
+
+<section id={id} class="scroll-mt-24 border-t border-border">
+  <div class="mx-auto max-w-6xl px-5 py-16 sm:px-8 lg:py-24">
+    <div class="max-w-3xl">
+      <p class="font-mono text-[11px] uppercase tracking-[0.22em] text-accent">
+        {eyebrow}
+      </p>
+      <h2 class="mt-4 text-3xl leading-tight sm:text-4xl">{title}</h2>
+      <p class="mt-5 max-w-prose text-base leading-relaxed text-muted">
+        {body}
+      </p>
+      {note && (
+        <p class="mt-5 flex max-w-2xl gap-3 border-l-2 border-alert bg-alert/5 px-4 py-3 text-sm leading-relaxed text-muted">
+          <span class="pt-0.5 font-mono text-[10px] uppercase tracking-[0.18em] text-text">
+            Note
+          </span>
+          <span>{note}</span>
+        </p>
+      )}
+    </div>
+
+    <ol class="mt-10 border-t border-border">
+      {items.map((item, index) => (
+        <li class="grid gap-3 border-b border-border py-6 sm:grid-cols-[12rem_1fr] sm:gap-8 lg:grid-cols-[15rem_1fr]">
+          <div class="flex items-baseline gap-3">
+            <span class="font-mono text-[10px] tracking-[0.12em] text-accent">
+              {String(index + 1).padStart(2, "0")}
+            </span>
+            <span class="font-mono text-[11px] uppercase tracking-[0.16em] text-accent">
+              {item.date}
+            </span>
+          </div>
+          <div>
+            <h3 class="text-lg leading-snug">{item.title}</h3>
+            <p class="mt-2 max-w-2xl text-sm leading-relaxed text-muted">
+              {item.body}
+            </p>
+          </div>
+        </li>
+      ))}
+    </ol>
+
+    {ctaText && (
+      <div class="mt-8 flex flex-col gap-5 border-l-2 border-accent bg-accent/5 px-5 py-5 sm:flex-row sm:items-center sm:justify-between">
+        <p class="max-w-2xl text-sm leading-relaxed text-text">{ctaText}</p>
+        <InquiryCTA product={product} label={ctaLabel ?? "Send us a message"} />
+      </div>
+    )}
+  </div>
+</section>

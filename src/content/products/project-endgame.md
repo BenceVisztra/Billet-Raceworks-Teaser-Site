@@ -1,7 +1,7 @@
 ---
 title: Project Endgame
 eyebrow: Race chassis
-status: In development
+status: Testing phase
 tagline: A karting-derived electric raceboard built around real racing tires, a CNC-milled aluminium chassis, and motorsport-grade suspension geometry.
 summary: Project Endgame is a competition platform built as one system — condition-specific race tires, a structural billet chassis, and load-reactive truck geometry. Electronics are enclosed inside the deck, with a 20S6P tabless battery on tap.
 heroImage: ../../assets/products/project-endgame/project-endgame-complete.png
@@ -184,6 +184,50 @@ electronics:
         - '~0.7 G 4WD acceleration'
         - '~80 km/h top speed'
         - 'Custom ESC, expected 2027 H2'
+timeline:
+  eyebrow: Expected timeline
+  title: From chassis production to the full package.
+  body: >-
+    The chassis is in the testing phase. Production starts after the CNC mill
+    moves to the new workshop in Q1 2027. Dates below are expected targets and
+    may shift as testing progresses.
+  note: >-
+    ABS, traction control, and torque vectoring require the full telemetry
+    package and custom ESCs.
+  items:
+    - date: Mid-February 2027
+      title: Bare / rolling chassis preorders open
+      body: >-
+        Preorders open for bare and rolling chassis builds.
+    - date: End of March 2027
+      title: Chassis shipping begins
+      body: >-
+        Chassis are expected to start shipping, with support to fit the
+        telemetry package once it is released.
+    - date: Q2 2027
+      title: Telemetry package enters testing
+      body: >-
+        The telemetry package enters the testing phase to gather data for
+        further development.
+    - date: H2 2027
+      title: ESCs enter field testing
+      body: >-
+        Custom ESCs are expected to enter field testing. Once the design is
+        proven, complete boards will be offered for sale with these soon after.
+    - date: Q4 2027
+      title: ABS and traction control field testing
+      body: >-
+        ABS and traction control are expected to enter field testing. Both
+        require the full telemetry package and custom ESCs.
+    - date: H1 2028
+      title: Torque vectoring release
+      body: >-
+        Torque vectoring is expected to release. It requires the full telemetry
+        package and custom ESCs.
+  ctaText: >-
+    Want a complete board but don't want to wait until the full package is
+    ready? Send us a message and we will see what we can arrange.
+  ctaLabel: Send us a message
 developer:
   name: Bence Visztra
   bio: >-

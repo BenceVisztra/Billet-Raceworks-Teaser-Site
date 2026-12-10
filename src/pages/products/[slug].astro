@@ -5,6 +5,7 @@ import { Image } from "astro:assets";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import HighlightStrip from "../../components/HighlightStrip.astro";
 import ProductSection from "../../components/ProductSection.astro";
+import ProductTimeline from "../../components/ProductTimeline.astro";
 import ElectronicsSetup from "../../components/ElectronicsSetup.astro";
 import OptionCards from "../../components/OptionCards.astro";
 import DevelopmentNotice from "../../components/DevelopmentNotice.astro";
@@ -184,6 +185,22 @@ const exploreLabel = data.comparison
   }
 
   {
+    data.timeline && (
+      <ProductTimeline
+        id={data.timeline.id}
+        eyebrow={data.timeline.eyebrow}
+        title={data.timeline.title}
+        body={data.timeline.body}
+        note={data.timeline.note}
+        items={data.timeline.items}
+        ctaText={data.timeline.ctaText}
+        ctaLabel={data.timeline.ctaLabel}
+        product={data.title}
+      />
+    )
+  }
+
+  {
     data.gallery && (
       <ProductGallery
         eyebrow={data.gallery.eyebrow}
@@ -242,11 +259,10 @@ const exploreLabel = data.comparison
           Inquiries
         </p>
         <h2 class="mt-3 text-3xl sm:text-4xl">
-          {data.title} is in development.
+          {data.title} — {data.status.toLowerCase()}.
         </h2>
         <p class="mt-3 max-w-xl text-sm leading-relaxed text-muted">
-          Request build details and availability as the platform approaches
-          release.
+          Request build details, chassis availability, and timeline updates.
         </p>
       </div>
       <InquiryCTA product={data.title} label="Start an inquiry" />
