@@ -4,7 +4,7 @@ Product teaser and technical platform pages for Billet Raceworks electric racebo
 
 ## Stack
 
-- **Astro 5** — static output, zero client JavaScript.
+- **Astro 5** — static output, minimal client JavaScript.
 - **Tailwind CSS v4** — via `@tailwindcss/vite`.
 - **TypeScript** — `astro/tsconfigs/strict`.
 
@@ -33,3 +33,17 @@ Pushes to `main` deploy to two targets:
 - **GitHub Pages** — builds via `.github/workflows/deploy.yml` at `https://bencevisztra.github.io/Billet-Raceworks-Teaser-Site/`.
 
 GitHub Pages requires **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+
+## Inquiry form
+
+`/inquire/` posts to **Netlify Forms** and redirects to `/inquire/thanks/` on
+success.
+
+After the first Netlify deploy, configure the email notification once:
+
+1. Open **Netlify → Forms → inquiry**.
+2. Go to **Settings → Form notifications**.
+3. Add an **Email notification** for `sales@billetraceworks.eu`.
+
+Netlify stores each submission and sends the notification email. The form is
+not processed on the GitHub Pages mirror.

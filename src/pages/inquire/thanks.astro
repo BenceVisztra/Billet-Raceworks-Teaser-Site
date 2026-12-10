@@ -1,0 +1,43 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { site, withBase } from "../../config/site";
+---
+
+<BaseLayout
+  title="Inquiry received"
+  description="Your inquiry has been sent to Billet Raceworks."
+>
+  <section class="mx-auto max-w-6xl px-5 py-20 sm:px-8 lg:py-28">
+    <p class="font-mono text-[11px] uppercase tracking-[0.22em] text-accent">
+      Inquiry
+    </p>
+    <h1 class="mt-4 max-w-2xl text-4xl leading-[0.95] sm:text-5xl">
+      Message received.
+    </h1>
+    <p class="mt-5 max-w-xl text-base leading-relaxed text-muted">
+      We will reply to the email address you provided. If you need to add
+      anything, send a follow-up to
+      <a
+        href={`mailto:${site.contactEmail}`}
+        class="text-text underline decoration-border underline-offset-4 transition-colors hover:text-accent"
+      >
+        {site.contactEmail}
+      </a>.
+    </p>
+
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a
+        href={withBase("/")}
+        class="inline-flex items-center justify-center gap-3 border border-accent bg-accent px-5 py-3 font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-bg transition-colors hover:border-accent-bright hover:bg-accent-bright"
+      >
+        Back to home <span aria-hidden="true">→</span>
+      </a>
+      <a
+        href={withBase("/products/")}
+        class="inline-flex items-center justify-center gap-3 border border-border px-5 py-3 font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-text transition-colors hover:border-accent hover:text-accent"
+      >
+        View platforms
+      </a>
+    </div>
+  </section>
+</BaseLayout>

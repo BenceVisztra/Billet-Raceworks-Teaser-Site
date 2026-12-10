@@ -1,0 +1,200 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { site, withBase } from "../config/site";
+
+const products = (await getCollection("products")).sort((a, b) =>
+  a.data.title.localeCompare(b.data.title),
+);
+const productOptions = products.map((product) => product.data.title);
+---
+
+<BaseLayout
+  title="Inquire"
+  description="Send an inquiry to Billet Raceworks about platforms, configurations, and availability."
+>
+  <section class="mx-auto max-w-6xl px-5 py-16 sm:px-8 lg:py-24">
+    <div class="grid gap-12 lg:grid-cols-12 lg:gap-16">
+      <div class="lg:col-span-4">
+        <p class="font-mono text-[11px] uppercase tracking-[0.22em] text-accent">
+          Inquiry
+        </p>
+        <h1 class="mt-4 text-4xl leading-[0.95] sm:text-5xl">
+          Send a message.
+        </h1>
+        <p class="mt-5 max-w-md text-base leading-relaxed text-muted">
+          Tell us what you are looking for, which platform you are interested
+          in, and any questions you have about the build.
+        </p>
+
+        <dl class="mt-8 space-y-5 border-t border-border pt-6">
+          <div>
+            <dt
+              class="font-mono text-[10px] uppercase tracking-[0.18em] text-muted"
+            >
+              Email
+            </dt>
+            <dd class="mt-2">
+              <a
+                href={`mailto:${site.contactEmail}`}
+                class="text-sm text-text underline decoration-border underline-offset-4 transition-colors hover:text-accent"
+              >
+                {site.contactEmail}
+              </a>
+            </dd>
+          </div>
+          <div>
+            <dt
+              class="font-mono text-[10px] uppercase tracking-[0.18em] text-muted"
+            >
+              Response
+            </dt>
+            <dd class="mt-2 text-sm leading-relaxed text-muted">
+              We reply by email, usually within two business days.
+            </dd>
+          </div>
+        </dl>
+
+        <a
+          href={withBase("/products/")}
+          class="mt-8 inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-muted transition-colors hover:text-accent"
+        >
+          View platforms <span aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <div class="lg:col-span-8">
+        <form
+          name="inquiry"
+          method="POST"
+          action={withBase("/inquire/thanks/")}
+          data-netlify="true"
+          netlify-honeypot="bot-field"
+          aria-label="Inquiry form"
+          class="border border-border bg-surface p-5 sm:p-6"
+        >
+          <input type="hidden" name="form-name" value="inquiry" />
+
+          <p class="hidden" aria-hidden="true">
+            <label>
+              Do not fill this out if you are human:
+              <input name="bot-field" />
+            </label>
+          </p>
+
+          <p
+            class="mb-6 font-mono text-[10px] uppercase tracking-[0.16em] text-muted"
+          >
+            Fields marked <span class="text-accent">*</span> are required.
+          </p>
+
+          <div class="grid gap-5 sm:grid-cols-2">
+            <label class="flex flex-col gap-2">
+              <span
+                class="font-mono text-[10px] uppercase tracking-[0.18em] text-muted"
+              >
+                Name <span class="text-accent" aria-hidden="true">*</span>
+              </span>
+              <input
+                type="text"
+                name="name"
+                autocomplete="name"
+                required
+                class="w-full border border-border bg-bg px-3 py-2.5 text-sm text-text transition-colors placeholder:text-muted/50 focus:border-accent"
+              />
+            </label>
+
+            <label class="flex flex-col gap-2">
+              <span
+                class="font-mono text-[10px] uppercase tracking-[0.18em] text-muted"
+              >
+                Email <span class="text-accent" aria-hidden="true">*</span>
+              </span>
+              <input
+                type="email"
+                name="email"
+                autocomplete="email"
+                required
+                class="w-full border border-border bg-bg px-3 py-2.5 text-sm text-text transition-colors placeholder:text-muted/50 focus:border-accent"
+              />
+            </label>
+
+            <label class="flex flex-col gap-2">
+              <span
+                class="font-mono text-[10px] uppercase tracking-[0.18em] text-muted"
+              >
+                Phone
+              </span>
+              <input
+                type="tel"
+                name="phone"
+                autocomplete="tel"
+                class="w-full border border-border bg-bg px-3 py-2.5 text-sm text-text transition-colors placeholder:text-muted/50 focus:border-accent"
+              />
+            </label>
+
+            <label class="flex flex-col gap-2">
+              <span
+                class="font-mono text-[10px] uppercase tracking-[0.18em] text-muted"
+              >
+                Product of interest
+              </span>
+              <select
+                name="product"
+                class="w-full border border-border bg-bg px-3 py-2.5 text-sm text-text transition-colors focus:border-accent"
+              >
+                <option value="General inquiry">General inquiry</option>
+                {productOptions.map((product) => (
+                  <option value={product}>{product}</option>
+                ))}
+                <option value="Other">Other</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="mt-5 flex flex-col gap-2">
+            <span
+              class="font-mono text-[10px] uppercase tracking-[0.18em] text-muted"
+            >
+              Questions <span class="text-accent" aria-hidden="true">*</span>
+            </span>
+            <textarea
+              name="message"
+              rows="7"
+              required
+              placeholder="Tell us what you are looking for..."
+              class="w-full resize-y border border-border bg-bg px-3 py-2.5 text-sm leading-relaxed text-text transition-colors placeholder:text-muted/50 focus:border-accent"
+            ></textarea>
+          </label>
+
+          <div
+            class="mt-6 flex flex-col gap-4 border-t border-border pt-5 sm:flex-row sm:items-center sm:justify-between"
+          >
+            <p class="max-w-md text-xs leading-relaxed text-muted">
+              Your details are used only to respond to this inquiry.
+            </p>
+            <button
+              type="submit"
+              class="inline-flex items-center justify-center gap-3 border border-accent bg-accent px-5 py-3 font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-bg transition-colors hover:border-accent-bright hover:bg-accent-bright"
+            >
+              Send inquiry <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <script is:inline>
+    const product = new URLSearchParams(window.location.search).get("product");
+    if (product) {
+      const select = document.querySelector('select[name="product"]');
+      if (select instanceof HTMLSelectElement) {
+        const option = Array.from(select.options).find(
+          (item) => item.value === product,
+        );
+        if (option) select.value = product;
+      }
+    }
+  </script>
+</BaseLayout>

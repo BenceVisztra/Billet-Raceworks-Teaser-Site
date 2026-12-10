@@ -1,5 +1,5 @@
 ---
-import { site } from "../config/site";
+import { withBase } from "../config/site";
 
 interface Props {
   product?: string;
@@ -15,10 +15,9 @@ const {
   class: className,
 } = Astro.props;
 
-const subject = product
-  ? `Inquiry — ${product}`
-  : `Inquiry — ${site.name}`;
-const href = `mailto:${site.contactEmail}?subject=${encodeURIComponent(subject)}`;
+const href = withBase(
+  product ? `/inquire/?product=${encodeURIComponent(product)}` : "/inquire/",
+);
 
 const variants = {
   primary:
