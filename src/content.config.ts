@@ -112,6 +112,9 @@ const products = defineCollection({
         .object({
           name: z.string(),
           bio: z.string(),
+          image: image().optional(),
+          imageAlt: z.string().optional(),
+          imageCaption: z.string().optional(),
         })
         .optional(),
     }),

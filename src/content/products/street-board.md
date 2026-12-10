@@ -169,4 +169,12 @@ gallery:
     - src: ../../assets/products/street-sr125/sr125-back-side.png
       alt: Rear three-quarter view of the Street Board on 125 mm SR125 wheels.
       caption: SR125 — rear three-quarter.
+developer:
+  name: Bence Visztra
+  bio: >-
+    Professional racer and engineer. Multiple racing podiums inform the
+    platform's geometry and packaging.
+  image: ../../assets/extra pictures/trophy.jpg
+  imageAlt: Bence Visztra holding a trophy on a race podium.
+  imageCaption: Race podium — trophy.
 ---

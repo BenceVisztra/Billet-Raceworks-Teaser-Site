@@ -189,4 +189,7 @@ developer:
   bio: >-
     Professional racer and engineer. Multiple racing podiums inform the
     platform's geometry and packaging.
+  image: ../../assets/extra pictures/trophy.jpg
+  imageAlt: Bence Visztra holding a trophy on a race podium.
+  imageCaption: Race podium — trophy.
 ---
