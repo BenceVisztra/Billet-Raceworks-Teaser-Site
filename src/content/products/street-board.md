@@ -160,13 +160,13 @@ gallery:
     Additional views of the daily setup. These renders are an early development
     state, not final production geometry.
   items:
-    - src: ../../assets/products/street-sr125/sr125-back-side.png
-      alt: Rear three-quarter view of the Street Board on 125 mm SR125 wheels.
-      caption: SR125 — rear three-quarter.
     - src: ../../assets/products/street-sr125/sr125-bottom.png
       alt: Underside view of the Street Board showing the chassis and drive packaging on SR125 wheels.
       caption: SR125 — underside and drive packaging.
     - src: ../../assets/products/street-sr125/sr125-top.png
       alt: Top view of the Street Board showing the deck outline, narrow trucks, and SR125 wheels.
       caption: SR125 — top view.
+    - src: ../../assets/products/street-sr125/sr125-back-side.png
+      alt: Rear three-quarter view of the Street Board on 125 mm SR125 wheels.
+      caption: SR125 — rear three-quarter.
 ---
